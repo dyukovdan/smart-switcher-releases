@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-ru.png" alt="Smart Switcher: умный переключатель раскладки клавиатуры для Windows, бесплатная альтернатива Punto Switcher" width="100%">
+  <img src="assets/banner-ru.png" alt="Smart Switcher исправляет ошибки, пока вы печатаете: падежи, запятые, опечатки и раскладка. Бесплатно для Windows, альтернатива Punto Switcher" width="100%">
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 По желанию: подсказки слов и продолжение фразы нейросетью (выключено по умолчанию).
 
 <p align="center">
-  <img src="assets/demo-ru.gif" alt="Как работает Smart Switcher: ghbdtn превращается в привет, опечатка пожалуста исправляется, клавиша Pause отменяет исправление" width="760">
+  <img src="assets/demo-ru.gif" alt="Как работает Smart Switcher: «новую квартира» становится «новую квартиру», в «я думаю что» появляется запятая, опечатка и раскладка исправляются, двойной Shift отменяет исправление" width="760">
 </p>
 
 ## Чем он отличается от проверки правописания
