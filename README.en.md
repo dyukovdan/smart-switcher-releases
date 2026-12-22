@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-en.png" alt="Smart Switcher: smart keyboard layout switcher for Windows, a free alternative to Punto Switcher" width="100%">
+  <img src="assets/banner-en.png" alt="Smart Switcher fixes your mistakes as you type: typos, wrong keyboard layout, and Russian grammar and commas. Free for Windows" width="100%">
 </p>
 
 <p align="center">
@@ -15,24 +15,24 @@
 
 <p align="center"><a href="README.md">Русский</a> · <b>English</b></p>
 
-# Smart Switcher — smart keyboard layout switcher for Windows
+# Smart Switcher fixes your mistakes as you type
 
 > **Public beta 0.1.5.** Everything important works day to day, but rough edges are possible. Found a bug? Tell us in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
 
-**Smart Switcher** fixes word agreement in Russian text as you type (case, gender, verb: «купил новую квартира» → «купил новую квартиру»), places commas and fixes typos.
-A single press of Shift tidies the whole sentence at the cursor, or the selected text.
-It also fixes text typed in the wrong keyboard layout: `ghbdtn` → `привет`, `руддщ` → `hello`.
-All of this runs locally on your PC, offline: the app has its own small neural models for agreement and commas.
-It is a free alternative to Punto Switcher that looks at context, not at a single word.
+**Smart Switcher** corrects your text by itself while you type, in everyday Windows apps: no underlines to click, nothing to copy or paste.
+It fixes typos (`recieve` → `receive`) and text typed in the wrong keyboard layout (`ghbdtn` → `привет`, `руддщ` → `hello`).
+In Russian it also fixes grammar: word agreement (case, gender, verb: «купил новую квартира» → «купил новую квартиру») and commas. **Grammar and commas are Russian only for now.**
+A single press of Shift tidies the whole sentence at the cursor, or the selected text. Double Shift puts it back.
+All of this runs on your PC, offline and without an account. It is free, and it also replaces Punto Switcher.
 
 It is built for people who type in two alphabets, such as English plus Russian, Ukrainian or Hebrew, and forget to switch the layout.
 
 ## Highlights
 
+- **Fixes typos and wrong layout.** `recieve` → `receive`, `ghbdtn` → `привет`.
 - **Fixes word agreement as you type.** Case, gender and verb form: «купил новую квартира» → «купил новую квартиру». Russian only.
 - **Places commas.** Type «я думаю что он прав» and get «я думаю, что он прав». Also Russian only.
 - **One Shift fixes the sentence** at the cursor, or the selected text. Don't like the result? Double Shift puts it back.
-- **Fixes wrong layout and typos.** `ghbdtn` → `привет`, `recieve` → `receive`.
 - **Works in everyday apps:** browsers, messengers, Notepad++, Claude. It is careful not to break passwords, terminal commands or links, and in terminals and code editors agreement and commas are off while you type.
 
 Optional: word suggestions and phrase continuation by a neural network (off by default).
@@ -41,7 +41,35 @@ Optional: word suggestions and phrase continuation by a neural network (off by d
   <img src="assets/demo-en.gif" alt="Smart Switcher in action: ghbdtn becomes привет, the typo recieve becomes receive, the Pause key undoes a fix" width="760">
 </p>
 
-## What makes it different
+## How it differs from grammar checkers
+
+Grammarly, LanguageTool and Word underline a mistake and wait for you to pick a correction. Smart Switcher makes the correction itself, right where you are typing. If you don't want it, double Shift undoes it.
+
+| | Smart Switcher | Grammarly | LanguageTool | Word |
+|---|---|---|---|---|
+| How it corrects | by itself, as you type | underlines, you accept | underlines, you accept | underlines, you accept |
+| Where it works | everyday Windows apps | browsers, Windows, Mac, phones | browsers, Word, some Windows apps | Word |
+| Your text | stays on your PC (cloud fixes are off by default) | goes to the service | goes to the service, or to your own server | depends on your settings |
+| English grammar | — typos only | ✅ | ✅ | ✅ |
+| Russian agreement and commas | ✅ | no Russian | partly | partly |
+| Wrong keyboard layout (`ghbdtn`) | ✅ | — | — | — |
+| Explanations and style advice | — | ✅ | ✅ | ✅ |
+| Price | free | basic free, Pro from $12 a month billed yearly | free on the website, browser extension only with Premium | part of Microsoft 365 |
+
+If you write only in English and want grammar and style advice, Grammarly or LanguageTool will suit you better. Smart Switcher is for people who write in Russian, or type in two alphabets, and want mistakes gone without clicking.
+
+We tried 85 new Russian phrases with version 0.1.5 and with the open version of LanguageTool 6.8, offline:
+
+| | Smart Switcher fixed by itself | LanguageTool suggested the right fix |
+|---|---|---|
+| Word agreement | **25 of 30** | 3 of 30, and flagged 8 more without the right fix |
+| Commas | **10 of 15** | 2 of 15, and flagged 3 more without the right fix |
+| Typos | 8 of 10 | **10 of 10** |
+| Correct phrases changed or flagged | 0 of 30 | 0 of 30 |
+
+We wrote the phrases ourselves and the set is small, so treat it as an illustration. [All phrases and results](docs/check-85.md) (in Russian). Other products are described from their own pages as of December 22, 2026; "partly" for LanguageTool comes from this check, for Word from its list of Russian rules.
+
+## How it differs from other layout switchers
 
 Classic switchers decide word by word, so they keep making the same mistakes. Smart Switcher is designed around those complaints.
 
@@ -162,10 +190,12 @@ On first launch the app shows a short four-step tutorial.
 
 All hotkeys can be changed in the settings. On a laptop without a Pause key, Ctrl+Shift+Space works well.
 
-## Comparison
+## Comparison with other layout switchers
 
 | | Smart Switcher | Punto Switcher | Caramba Switcher | Orfo Switcher |
 |---|---|---|---|---|
+| Fixes word agreement in Russian | ✅ | — | — | — |
+| Places commas in Russian | ✅ | — | — | — |
 | Remembers the language per app and per chat | ✅ | — | — | — |
 | Leaves acronyms alone (KPI, CRM) | ✅ | partly | partly | — |
 | Password protection | ✅ | — | ✅ | — |
@@ -175,7 +205,7 @@ All hotkeys can be changed in the settings. On a laptop without a Pause key, Ctr
 | Typo fixes | ✅ | highlight only | Pro | ✅ |
 | Learns from undos | ✅ | suggests after several undos | — | asks about new words |
 | Keeps a log of typed text | no | yes | — | — |
-| Price | free | free | free basic, paid Pro | — |
+| Price | free | free | main version is Pro, paid | — |
 
 Based on the vendors' public descriptions and user reviews as of December 2026. If something is wrong, open an [issue](https://github.com/dyukovdan/smart-switcher-releases/issues) and we will fix it.
 
