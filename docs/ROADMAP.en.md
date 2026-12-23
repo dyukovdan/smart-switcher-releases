@@ -35,6 +35,10 @@ The order within each section may change.
 
 ## Shipped
 
+**0.1.8**
+- Hyphenated Russian words typed with a space («почему то», «кто то», «что нибудь») are joined correctly, and the neighbouring word no longer disappears.
+- No extra comma is added before such words.
+
 **0.1.7**
 - A «ё» setting: use «ё», always write «е», or leave as typed.
 - Layout chosen by the meaning of the whole phrase: English words, names and abbreviations inside Russian text stay as typed.
