@@ -12,6 +12,7 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 
 ## Next
 
+- Corrections while you are still in the sentence, without waiting for the full stop: commas, typos and agreement of neighbouring words, as soon as the program is sure.
 - Working in windows of programs run as administrator.
 - Simpler, clearer settings and tray menu.
 - Capital letters in names and places («москва» → «Москва»).
@@ -20,7 +21,6 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 - Accidental repeated words («в в» → «в»), while «да да» and «еле еле» stay.
 - Remembering your names and how you write about yourself (купил or купила).
 - Error correction in English.
-- A digitally signed installer, so Windows stops showing a warning.
 
 ## Ideas for later
 
@@ -28,7 +28,8 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 - Rewrite the selected text: shorter, simpler, more formal, friendlier.
 - Translate the selected text in place.
 - A shared term list for teams.
-- Install from Microsoft Store and winget.
+- Other ways to install: winget and, if it works out, Microsoft Store.
+- A digitally signed installer, if we find a suitable way.
 
 The order within each section may change.
 

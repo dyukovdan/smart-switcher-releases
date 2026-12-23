@@ -1,18 +1,17 @@
 <p align="center">
-  <img src="assets/banner-en.png" alt="Smart Switcher fixes your mistakes as you type: typos, wrong keyboard layout, and Russian grammar and commas. Free for Windows" width="100%">
+  <img src="assets/banner-en.png" alt="Smart Switcher fixes your mistakes as you type: typos, wrong keyboard layout, and Russian grammar and commas. For Windows" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.7/SmartSwitcher-0.1.7-setup.exe"><img src="assets/download-en.png" alt="Download for Windows" width="420"></a>
 </p>
 
-<p align="center">Click the button to download one file: the installer, 84 MB. Windows 10 or 11, free. <a href="#how-to-install">How to install</a></p>
+<p align="center">Click the button to download one file: the installer, 84 MB. Works on Windows 10 and 11. <a href="#how-to-install">How to install</a></p>
 
 <p align="center">
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/latest"><img src="https://img.shields.io/github/v/release/dyukovdan/smart-switcher-releases?label=version&color=2c2c2c" alt="Latest version"></a>
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases"><img src="https://img.shields.io/github/downloads/dyukovdan/smart-switcher-releases/total?label=downloads&color=2c2c2c" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2c2c2c" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/price-free-2c2c2c" alt="Free">
 </p>
 
 <p align="center"><a href="README.md">Русский</a> · <b>English</b> · <a href="docs/ROADMAP.en.md">Roadmap</a></p>
@@ -25,7 +24,7 @@
 It fixes typos (`recieve` → `receive`) and text typed in the wrong keyboard layout (`ghbdtn` → `привет`, `руддщ` → `hello`).
 In Russian it also fixes grammar: word agreement (case, gender, verb: «купил новую квартира» → «купил новую квартиру») and commas. **Grammar and commas are Russian only for now.**
 A single press of Shift tidies the whole sentence at the cursor, or the selected text. Double Shift puts it back.
-All of this runs on your PC, offline and without an account. It is free, and it also replaces Punto Switcher.
+All of this runs on your PC, offline and without an account. It also replaces Punto Switcher.
 
 It is built for people who type in two alphabets, such as English plus Russian, Ukrainian or Hebrew, and forget to switch the layout.
 
@@ -42,8 +41,10 @@ Done. The app opens by itself and shows how to use it in four short steps. Its i
   <img src="assets/smartscreen-en.png" alt="Diagram of the blue Windows window: first click More info, then Run anyway" width="760">
 </p>
 
+> **Why does Windows show a warning?** The app is made by one person and has no paid signature. We wanted to publish it in the Microsoft Store, where signing is free, but Microsoft rejected the developer account and did not give a reason. Other developers, including some from Russia, report the same kind of rejection ([example](https://learn.microsoft.com/en-us/answers/questions/6052127/individual-store-developer-account-country-russia), [another one](https://learn.microsoft.com/en-us/answers/questions/6038992/individual-microsoft-store-developer-verification)). We think this is unfair, have asked Microsoft to review the decision and are waiting for a reply. For now you have to click one extra button: "More info" → "Run anyway". Sorry for the inconvenience.
+
 **Didn't work?**
-- There is no blue window with "More info", but Windows 11 still won't run the file. Most likely Smart App Control is on. It blocks unsigned apps, and [there is no way to allow a single app](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003). We don't recommend turning protection off for us; please wait for the Microsoft Store version, we are preparing it.
+- There is no blue window with "More info", but Windows 11 still won't run the file. Most likely Smart App Control is on. It blocks unsigned apps, and [there is no way to allow a single app](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003). The app can't be installed on such a PC for now. We don't recommend turning protection off for us.
 - Something else? [Write to us](https://github.com/dyukovdan/smart-switcher-releases/issues), ideally with a screenshot. We'll help.
 
 ## Highlights
@@ -73,7 +74,6 @@ Grammarly, LanguageTool and Word underline a mistake and wait for you to pick a 
 | Russian agreement and commas | ✅ | no Russian | partly | partly |
 | Wrong keyboard layout (`ghbdtn`) | ✅ | — | — | — |
 | Explanations and style advice | — | ✅ | ✅ | ✅ |
-| Price | free | basic free, Pro from $12 a month billed yearly | free on the website, browser extension only with Premium | part of Microsoft 365 |
 
 If you write only in English and want grammar and style advice, Grammarly or LanguageTool will suit you better. Smart Switcher is for people who write in Russian, or type in two alphabets, and want mistakes gone without clicking.
 
@@ -213,7 +213,6 @@ All hotkeys can be changed in the settings. On a laptop without a Pause key, Ctr
 | Typo fixes | ✅ | highlight only | Pro | ✅ |
 | Learns from undos | ✅ | suggests after several undos | — | asks about new words |
 | Keeps a log of typed text | no | yes | — | — |
-| Price | free | free | main version is Pro, paid | — |
 
 Based on the vendors' public descriptions and user reviews as of December 2026. If something is wrong, open an [issue](https://github.com/dyukovdan/smart-switcher-releases/issues) and we will fix it.
 
@@ -235,15 +234,15 @@ Unlike Punto, it also fixes word agreement and places commas in Russian as you t
 </details>
 
 <details>
-<summary><b>Is it free? Any ads?</b></summary>
+<summary><b>Are there any ads?</b></summary>
 
-Free, no ads, no time limits. You can support development on <a href="https://boosty.to/smartswitcher/donate">Boosty</a>.
+No, the app has no ads. You can support development on <a href="https://boosty.to/smartswitcher/donate">Boosty</a>.
 </details>
 
 <details>
 <summary><b>Why does Windows say "Unknown publisher"?</b></summary>
 
-The app does not have a paid code signing certificate yet. Click "More info" → "Run anyway". Code signing and a Microsoft Store release are planned.
+The app does not have a paid code signing certificate yet. Click "More info" → "Run anyway". Why there is no signature is explained in <a href="#how-to-install">the install steps</a>.
 </details>
 
 <details>
@@ -282,7 +281,7 @@ The agreement and comma models were trained by the project and belong to it: the
 
 ## Support the project
 
-Smart Switcher is made by one person together with AI: the code is written with **Claude Code** and **GPT Astra (Codex)**. The app is free. If it saves you time, support it on **[Boosty](https://boosty.to/smartswitcher/donate)**: donations pay for the subscriptions to these tools so the app keeps getting better, and for new languages.
+Smart Switcher is made by one person together with AI: the code is written with **Claude Code** and **GPT Astra (Codex)**. If the app saves you time, support it on **[Boosty](https://boosty.to/smartswitcher/donate)**: donations pay for the subscriptions to these tools so the app keeps getting better, and for new languages.
 
 ## About this repository
 
