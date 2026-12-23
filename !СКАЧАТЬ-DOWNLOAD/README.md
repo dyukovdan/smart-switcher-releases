@@ -18,7 +18,7 @@
 </p>
 
 **Не получилось?**
-- Синего окна с кнопкой «Подробнее» нет, а Windows 11 всё равно не даёт запустить файл. Скорее всего, включено «Интеллектуальное управление приложениями». Оно блокирует программы без подписи, и [сделать исключение для одной программы нельзя](https://support.microsoft.com/ru-ru/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions). Отключать защиту ради нас не советуем, лучше дождитесь версии в Microsoft Store, мы её готовим.
+- Синего окна с кнопкой «Подробнее» нет, а Windows 11 всё равно не даёт запустить файл. Скорее всего, включено «Интеллектуальное управление приложениями». Оно блокирует программы без подписи, и [сделать исключение для одной программы нельзя](https://support.microsoft.com/ru-ru/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions). На таком компьютере программа пока не ставится. Отключать защиту ради нас не советуем.
 - Что-то другое? [Напишите нам](https://github.com/dyukovdan/smart-switcher-releases/issues), лучше со снимком экрана. Поможем.
 
 [Что умеет программа](../README.md)
@@ -43,7 +43,7 @@ Done. The app opens by itself and shows how to use it in four short steps. Its i
 </p>
 
 **Didn't work?**
-- There is no blue window with "More info", but Windows 11 still won't run the file. Most likely Smart App Control is on. It blocks unsigned apps, and [there is no way to allow a single app](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003). We don't recommend turning protection off for us; please wait for the Microsoft Store version, we are preparing it.
+- There is no blue window with "More info", but Windows 11 still won't run the file. Most likely Smart App Control is on. It blocks unsigned apps, and [there is no way to allow a single app](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003). The app can't be installed on such a PC for now. We don't recommend turning protection off for us.
 - Something else? [Write to us](https://github.com/dyukovdan/smart-switcher-releases/issues), ideally with a screenshot. We'll help.
 
 [What the app does](../README.en.md)
