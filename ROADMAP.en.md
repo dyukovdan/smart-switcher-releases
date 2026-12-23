@@ -1,0 +1,54 @@
+<p align="center"><a href="ROADMAP.md">Русский</a> · <b>English</b></p>
+
+# Smart Switcher roadmap
+
+A short view of what has shipped, what we are working on and what comes next. No dates: a version ships when it passes our checks on real typing.
+
+Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues) or open a new one. Votes count when we pick the next piece of work.
+
+## In progress
+
+- **More accurate Russian word agreement** (case, gender, verb): one shared model for agreement and the letter «ё», with context from neighbouring sentences.
+- **Layout by meaning:** `ghbdtn` → «привет», while nicknames, code, passwords and English words inside a Russian phrase stay as typed.
+- **A «ё» setting:** "use ё", "always е" or "leave as typed".
+- **Plain text boxes in Edge and other browsers:** corrections should work the same everywhere.
+
+## Next
+
+- Working in windows of programs run as administrator.
+- Simpler, clearer settings and tray menu.
+- Capital letters in names and places («москва» → «Москва»).
+- Russian «не», «-то», «-нибудь» written together, apart or hyphenated; «-тся» vs «-ться» by meaning.
+- Next-word suggestions already in the right form.
+- Accidental repeated words («в в» → «в»), while «да да» and «еле еле» stay.
+- Remembering your names and how you write about yourself (купил or купила).
+- Error correction in English.
+- A digitally signed installer, so Windows stops showing a warning.
+
+## Ideas for later
+
+- Correction in more languages: Spanish, Portuguese, German, French, Turkish, Italian, Polish, Ukrainian, Dutch, with a product page in each of them.
+- Rewrite the selected text: shorter, simpler, more formal, friendlier.
+- Translate the selected text in place.
+- A shared term list for teams.
+- macOS and Linux versions.
+- Install from Microsoft Store and winget.
+
+The order within each section may change.
+
+## Shipped
+
+**0.1.6**
+- The cursor no longer jumps when the program fixes text behind it.
+- More reliable input: no lost or doubled keystrokes when typing fast.
+- Works again after sleep and lock.
+- Does nothing at all in password, PIN and card number fields.
+
+**0.1.5** — first public beta
+- Russian word agreement as you type (case, gender, verb), with our own neural network running on your computer.
+- Commas as you type.
+- Shift tidies up the sentence at the cursor or the selected text; double Shift undoes.
+- Wrong keyboard layout and typo fixes.
+- A short tutorial on first launch.
+
+Details of each version are on the [releases](https://github.com/dyukovdan/smart-switcher-releases/releases) page.
