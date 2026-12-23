@@ -12,6 +12,7 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 
 ## Next
 
+- Corrections while you are still in the sentence, without waiting for the full stop: commas, typos and agreement of neighbouring words, as soon as the program is sure.
 - Working in windows of programs run as administrator.
 - Simpler, clearer settings and tray menu.
 - Capital letters in names and places («москва» → «Москва»).
@@ -33,6 +34,10 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 The order within each section may change.
 
 ## Shipped
+
+**0.1.8**
+- Hyphenated Russian words typed with a space («почему то», «кто то», «что нибудь») are joined correctly, and the neighbouring word no longer disappears.
+- No extra comma is added before such words.
 
 **0.1.7**
 - A «ё» setting: use «ё», always write «е», or leave as typed.

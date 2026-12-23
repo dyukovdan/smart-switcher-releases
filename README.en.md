@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.7/SmartSwitcher-0.1.7-setup.exe"><img src="assets/download-en.png" alt="Download for Windows" width="420"></a>
+  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.9/SmartSwitcher-0.1.9-setup.exe"><img src="assets/download-en.png" alt="Download for Windows" width="420"></a>
 </p>
 
 <p align="center">Click the button to download one file: the installer, 84 MB. Works on Windows 10 and 11. <a href="#how-to-install">How to install</a></p>
@@ -18,7 +18,7 @@
 
 # Smart Switcher fixes your mistakes as you type
 
-> **Public beta 0.1.7.** Everything important works day to day, but rough edges are possible. Found a bug? Tell us in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
+> **Public beta 0.1.9.** Everything important works day to day, but rough edges are possible. Found a bug? Tell us in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
 
 **A small AI that lives on your PC and fixes your Russian as you type.** Plus typos and the wrong keyboard layout, in English too. No internet, no account.
 
@@ -32,7 +32,7 @@ It is built for people who type in two alphabets, such as English plus Russian, 
 
 ## How to install
 
-1. **[Download the installer](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.7/SmartSwitcher-0.1.7-setup.exe)**. It is one file, `SmartSwitcher-0.1.7-setup.exe`. You don't need to download anything else.
+1. **[Download the installer](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.9/SmartSwitcher-0.1.9-setup.exe)**. It is one file, `SmartSwitcher-0.1.9-setup.exe`. You don't need to download anything else.
 2. **Open the downloaded file** with a double click: it is in your Downloads folder. If the browser asks whether to keep the file, keep it.
 3. **If Windows shows a blue window**, click "More info", then "Run anyway". Windows does this for apps without a paid digital signature, and ours doesn't have one yet.
 4. **Choose the language, then click "Next", "Install" and "Finish".** If Windows asks for permission, answer "Yes": the installer adds a free Microsoft component (.NET) once, and the app can't start without it. This step needs internet.
@@ -70,7 +70,8 @@ AI writing tools usually live on a server: you send your text there and wait. Th
 - **It is on your PC.** It installs with the app and works offline.
 - **It is small and does one job.** The word agreement model is about 37 MB. It doesn't chat or rewrite your text, it picks the right form of a word.
 - **We trained it ourselves.** The agreement model was trained for Smart Switcher. The comma model is based on the open RUPunct_small and fine-tuned by us.
-- **You have the last word.** Double Shift undoes a fix, and the app remembers it.
+- **You have the last word.** Double Shift undoes a fix, even if you have typed a few more words since. The word goes to your personal dictionary, and the app leaves it alone from then on.
+- **You choose what it fixes.** Layout, typos, word endings, punctuation and capital letters can be turned on and off separately.
 
 For now this AI handles Russian grammar and commas. English gets typo and layout fixes.
 
@@ -189,7 +190,7 @@ It does not switch between two Latin layouts (for example German and English): t
 
 **Requirements:** Windows 10 or 11, 64-bit. Administrator rights are needed only once, if the PC does not have the .NET 10 Desktop Runtime yet.
 
-**Files on the [release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** to install the app you only need `SmartSwitcher-0.1.7-setup.exe`. The app downloads `update.exe` by itself when it updates. You don't need `data.zip` or Source code to install: the first holds CC BY-SA dictionaries, the second is a copy of this page.
+**Files on the [release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** to install the app you only need `SmartSwitcher-0.1.9-setup.exe`. The app downloads `update.exe` by itself when it updates. You don't need `data.zip` or Source code to install: the first holds CC BY-SA dictionaries, the second is a copy of this page.
 
 ## Known limitations
 
@@ -235,8 +236,8 @@ Based on the vendors' public descriptions and user reviews as of December 2026. 
 
 Full text: [privacy policy](PRIVACY.md).
 
-- What you type is not logged and not sent anywhere. No telemetry. In the app's own log, typed text is hidden: only its length is written.
-- The app itself goes online only for the daily update check on GitHub and to download updates, and, if you ask for it, to download the neural network model. Agreement and commas by our own model work offline.
+- What you type is not logged and not sent anywhere. In the app's own log, typed text is hidden: only its length is written.
+- The app itself goes online for the daily update check on GitHub, to download updates and, only if you answer "yes" to its question, to [count active users](PRIVACY.md#counting-active-users): it opens a dated file link on GitHub, with no ID. If you ask for it, the app also downloads the neural network model. Agreement and commas by our own model work offline.
 - Cloud fixes are off by default. If you turn them on, the sentence goes to ChatGPT (Codex) under your subscription (or to another service you choose): when you press Shift, and also without it while you type, if a finished sentence has words the app does not know, or if after you change a word in the middle the app finds nothing to adjust by itself. Passwords, terminals and excluded apps are never sent.
 - What the app has learned (single words, undone fixes, per-app stats) is in `%APPDATA%\SmartSwitcher\profile.json`. Delete it to reset learning. If you turn on word suggestions, their memory (words and how often they go together) is kept in the same folder.
 
