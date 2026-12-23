@@ -4,7 +4,7 @@
 
 Smart Switcher corrects text as you type in Windows. To do that it has to read what you type, so this page explains exactly what happens to that text.
 
-**In short:** your text is processed on your computer. The app has no account and no ads. The developer never receives what you type. The only thing counted is how many people use the app, without any ID; see [Counting active users](#counting-active-users). You can turn that off.
+**In short:** your text is processed on your computer. The app has no account and no ads. The developer never receives what you type. If you agree, the app also helps count how many people use it, without any ID; see [Counting active users](#counting-active-users).
 
 ## What the app reads
 
@@ -30,7 +30,7 @@ None of this is sent to the developer.
 
 ## Counting active users
 
-Starting with version 0.1.8, the app helps count how many people use it. It requests a link to a small marker file on our GitHub releases page:
+Starting with version 0.1.8, the app asks once whether it may count you among its users. Until you answer "yes", nothing is sent for this. If you agree, it requests a link to a small marker file on our GitHub releases page:
 
 - once a day, and once more in each new week and month: a file with that date, week or month in its name;
 - once a month: a file with the interface language in its name;
@@ -38,7 +38,7 @@ Starting with version 0.1.8, the app helps count how many people use it. It requ
 
 The requests are spread over the day. GitHub counts how many times each link was opened, and that total is all the developer sees. The request contains no text, no name, no account and no ID of you or your computer, so requests cannot be linked to each other or to you by the developer. Like any site, GitHub sees your IP address; it does not pass it to us. The totals are public.
 
-To turn it off, open the settings, go to "About" and switch off "Count me among users". In the GitHub version it is also off when update checks are off.
+You can change your answer at any time: open the settings, go to "About" and use the "Count me among users" switch. In the GitHub version it is also off when update checks are off.
 
 ## When text or other data leaves your computer
 
@@ -71,7 +71,7 @@ If the policy changes, the new text and its date appear on this page. Questions:
 
 Smart Switcher исправляет текст в Windows, пока вы печатаете. Для этого программе нужно читать набранное, поэтому здесь точно описано, что с этим текстом происходит.
 
-**Коротко:** текст обрабатывается на вашем компьютере. В программе нет учётной записи и рекламы. Разработчик никогда не получает набранный текст. Считается только общее число пользователей, без какого-либо номера, см. [Подсчёт активных пользователей](#подсчёт-активных-пользователей). Это можно отключить.
+**Коротко:** текст обрабатывается на вашем компьютере. В программе нет учётной записи и рекламы. Разработчик никогда не получает набранный текст. Если вы согласитесь, программа ещё поможет посчитать, сколько людей ею пользуется, без какого-либо номера, см. [Подсчёт активных пользователей](#подсчёт-активных-пользователей).
 
 ## Что программа читает
 
@@ -97,7 +97,7 @@ Smart Switcher исправляет текст в Windows, пока вы печ�
 
 ## Подсчёт активных пользователей
 
-Начиная с версии 0.1.8 программа помогает посчитать, сколько людей ею пользуется. Она обращается по ссылке к маленькому файлу-отметке на нашей странице выпусков GitHub:
+Начиная с версии 0.1.8 программа один раз спрашивает, можно ли считать вас среди пользователей. Пока вы не ответите «да», для подсчёта ничего не отправляется. Если вы согласны, она обращается по ссылке к маленькому файлу-отметке на нашей странице выпусков GitHub:
 
 - раз в день и ещё по разу в каждую новую неделю и месяц: файл с этой датой, неделей или месяцем в имени;
 - раз в месяц: файл с языком интерфейса в имени;
@@ -105,7 +105,7 @@ Smart Switcher исправляет текст в Windows, пока вы печ�
 
 Обращения разнесены по времени. GitHub считает, сколько раз открыли каждую ссылку, и разработчик видит только это общее число. В обращении нет текста, имени, учётной записи и какого-либо номера, вашего или компьютера, поэтому разработчик не может связать обращения между собой или с вами. Как любой сайт, GitHub видит ваш IP-адрес, нам он его не передаёт. Общие числа открыты для всех.
 
-Чтобы отключить подсчёт, откройте в настройках раздел «О программе» и выключите «Считать меня среди пользователей». В версии с GitHub он выключен и тогда, когда выключена проверка обновлений.
+Ответ можно изменить в любой момент: в настройках, в разделе «О программе», есть переключатель «Считать меня среди пользователей». В версии с GitHub он выключен и тогда, когда выключена проверка обновлений.
 
 ## Когда текст или другие данные покидают компьютер
 
