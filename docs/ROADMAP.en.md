@@ -31,7 +31,6 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 - Rewrite the selected text: shorter, simpler, more formal, friendlier.
 - Translate the selected text in place.
 - A shared term list for teams.
-- macOS and Linux versions.
 - Install from Microsoft Store and winget.
 
 The order within each section may change.
