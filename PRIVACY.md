@@ -30,7 +30,7 @@ None of this is sent to the developer.
 
 ## Counting active users
 
-Starting with version 0.1.8, the app asks once whether it may count you among its users. Until you answer "yes", nothing is sent for this. If you agree, it requests a link to a small marker file on our GitHub releases page:
+Starting with version 0.1.9, the app asks once whether it may count you among its users. Until you answer "yes", nothing is sent for this. If you agree, it requests a link to a small marker file on our GitHub releases page:
 
 - once a day, and once more in each new week and month: a file with that date, week or month in its name;
 - once a month: a file with the interface language in its name;
@@ -97,7 +97,7 @@ Smart Switcher исправляет текст в Windows, пока вы печ�
 
 ## Подсчёт активных пользователей
 
-Начиная с версии 0.1.8 программа один раз спрашивает, можно ли считать вас среди пользователей. Пока вы не ответите «да», для подсчёта ничего не отправляется. Если вы согласны, она обращается по ссылке к маленькому файлу-отметке на нашей странице выпусков GitHub:
+Начиная с версии 0.1.9 программа один раз спрашивает, можно ли считать вас среди пользователей. Пока вы не ответите «да», для подсчёта ничего не отправляется. Если вы согласны, она обращается по ссылке к маленькому файлу-отметке на нашей странице выпусков GitHub:
 
 - раз в день и ещё по разу в каждую новую неделю и месяц: файл с этой датой, неделей или месяцем в имени;
 - раз в месяц: файл с языком интерфейса в имени;
