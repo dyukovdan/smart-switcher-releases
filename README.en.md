@@ -219,6 +219,8 @@ Based on the vendors' public descriptions and user reviews as of December 2026. 
 
 ## Privacy
 
+Full text: [privacy policy](PRIVACY.md).
+
 - What you type is not logged and not sent anywhere. No telemetry. In the app's own log, typed text is hidden: only its length is written.
 - The app itself goes online only for the daily update check on GitHub and to download updates, and, if you ask for it, to download the neural network model. Agreement and commas by our own model work offline.
 - Cloud fixes are off by default. If you turn them on, the sentence goes to ChatGPT (Codex) under your subscription (or to another service you choose): when you press Shift, and also without it while you type, if a finished sentence has words the app does not know, or if after you change a word in the middle the app finds nothing to adjust by itself. Passwords, terminals and excluded apps are never sent.
@@ -280,7 +282,7 @@ The agreement and comma models were trained by the project and belong to it: the
 
 ## Support the project
 
-Smart Switcher is made by one person together with AI: the code is written with **Claude Code** and **GPT Astra (Codex)**. The app is free. If it saves you time, support it on **[Boosty](https://boosty.to/smartswitcher/donate)**: donations pay for the subscriptions to these tools so the app keeps getting better, and for code signing (so Windows stops warning) and new languages.
+Smart Switcher is made by one person together with AI: the code is written with **Claude Code** and **GPT Astra (Codex)**. The app is free. If it saves you time, support it on **[Boosty](https://boosty.to/smartswitcher/donate)**: donations pay for the subscriptions to these tools so the app keeps getting better, and for new languages.
 
 ## About this repository
 
