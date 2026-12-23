@@ -1,18 +1,17 @@
 <p align="center">
-  <img src="assets/banner-ru.png" alt="Smart Switcher исправляет ошибки, пока вы печатаете: падежи, запятые, опечатки и раскладка. Бесплатно для Windows, альтернатива Punto Switcher" width="100%">
+  <img src="assets/banner-ru.png" alt="Smart Switcher исправляет ошибки, пока вы печатаете: падежи, запятые, опечатки и раскладка. Для Windows, альтернатива Punto Switcher" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.7/SmartSwitcher-0.1.7-setup.exe"><img src="assets/download-ru.png" alt="Скачать для Windows" width="420"></a>
 </p>
 
-<p align="center">Нажмите кнопку, и скачается один файл: установщик, 84 МБ. Windows 10 или 11, бесплатно. <a href="#как-установить">Как установить</a></p>
+<p align="center">Нажмите кнопку, и скачается один файл: установщик, 84 МБ. Подходит для Windows 10 и 11. <a href="#как-установить">Как установить</a></p>
 
 <p align="center">
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/latest"><img src="https://img.shields.io/github/v/release/dyukovdan/smart-switcher-releases?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=2c2c2c" alt="Последняя версия"></a>
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases"><img src="https://img.shields.io/github/downloads/dyukovdan/smart-switcher-releases/total?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&color=2c2c2c" alt="Скачиваний"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2c2c2c" alt="Windows 10 и 11">
-  <img src="https://img.shields.io/badge/%D1%86%D0%B5%D0%BD%D0%B0-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-2c2c2c" alt="Бесплатно">
 </p>
 
 <p align="center"><b>Русский</b> · <a href="README.en.md">English</a> · <a href="docs/ROADMAP.md">План развития</a></p>
@@ -25,7 +24,7 @@
 Одно нажатие Shift приводит в порядок всё предложение у курсора или выделенный текст.
 А ещё исправляет набранное не в той раскладке: `ghbdtn` → `привет`, `руддщ` → `hello`.
 Всё это работает прямо на компьютере, без интернета: для согласования и запятых у программы свои небольшие нейросети.
-Это бесплатная программа для Windows. Она работает и как корректор русского текста, и как замена Punto Switcher.
+Smart Switcher работает и как корректор русского текста, и как замена Punto Switcher.
 
 ## Как установить
 
@@ -40,7 +39,7 @@
   <img src="assets/smartscreen-ru.png" alt="Схема синего окна Windows: сначала нажмите «Подробнее», затем «Выполнить в любом случае»" width="760">
 </p>
 
-> **Почему Windows показывает предупреждение?** Программу делает один человек, и она бесплатная. Платной подписи у неё нет. Мы хотели выпустить её в Microsoft Store, где подпись бесплатная, но Microsoft отклонила аккаунт разработчика и не назвала причину. О таких же отказах пишут и другие разработчики, в том числе из России ([пример](https://learn.microsoft.com/en-us/answers/questions/6052127/individual-store-developer-account-country-russia), [ещё один](https://learn.microsoft.com/en-us/answers/questions/6038992/individual-microsoft-store-developer-verification)). Мы считаем это несправедливым, попросили пересмотреть решение и ждём ответа. Пока придётся нажать одну лишнюю кнопку: «Подробнее» → «Выполнить в любом случае». Извините за неудобство.
+> **Почему Windows показывает предупреждение?** Программу делает один человек, платной подписи у неё нет. Мы хотели выпустить её в Microsoft Store, где подпись бесплатная, но Microsoft отклонила аккаунт разработчика и не назвала причину. О таких же отказах пишут и другие разработчики, в том числе из России ([пример](https://learn.microsoft.com/en-us/answers/questions/6052127/individual-store-developer-account-country-russia), [ещё один](https://learn.microsoft.com/en-us/answers/questions/6038992/individual-microsoft-store-developer-verification)). Мы считаем это несправедливым, попросили пересмотреть решение и ждём ответа. Пока придётся нажать одну лишнюю кнопку: «Подробнее» → «Выполнить в любом случае». Извините за неудобство.
 
 **Не получилось?**
 - Синего окна с кнопкой «Подробнее» нет, а Windows 11 всё равно не даёт запустить файл. Скорее всего, включено «Интеллектуальное управление приложениями». Оно блокирует программы без подписи, и [сделать исключение для одной программы нельзя](https://support.microsoft.com/ru-ru/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions). На таком компьютере программа пока не ставится. Отключать защиту ради нас не советуем.
@@ -74,7 +73,6 @@ LanguageTool, Орфограммка и Word показывают ошибку �
 | Запятые в русском | ✅ | частично | ✅ | ✅ | ✅ |
 | Чужая раскладка (`ghbdtn`) | ✅ | — | — | — | — |
 | Объясняет ошибку, советует по стилю | — | ✅ | ✅ | стиль | ✅ |
-| Цена | бесплатно | на сайте бесплатно, расширение для браузера только в Premium, 69,90 $ в год | 6000 знаков бесплатно, дальше от 150 ₽ | бесплатно | в составе Microsoft 365 |
 
 Для вычитки большой статьи с объяснениями и советами по стилю лучше подойдёт Орфограммка или LanguageTool. Smart Switcher нужен там, где вы пишете каждый день: в письмах, чатах и заметках. Grammarly русский язык не поддерживает.
 
@@ -216,7 +214,6 @@ Punto Switcher и его аналоги работают по одному сл�
 | Исправление опечаток | ✅ | подсветка | в Pro | ✅ |
 | Учится на отменах | ✅ | предлагает после нескольких отмен | — | спрашивает про новые слова |
 | Дневник набранного текста | не ведёт | есть | — | — |
-| Цена | бесплатно | бесплатно | основная версия Pro, платная | — |
 
 По открытым описаниям программ и отзывам пользователей на декабрь 2026 года. Если где-то ошибка, напишите в [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues), поправим.
 
@@ -238,9 +235,9 @@ Punto Switcher и его аналоги работают по одному сл�
 </details>
 
 <details>
-<summary><b>Это бесплатно? Есть реклама?</b></summary>
+<summary><b>Есть ли реклама?</b></summary>
 
-Бесплатно, без рекламы и без ограничений по времени. Разработку можно поддержать на <a href="https://boosty.to/smartswitcher/donate">Boosty</a>.
+Нет, рекламы в программе нет. Разработку можно поддержать на <a href="https://boosty.to/smartswitcher/donate">Boosty</a>.
 </details>
 
 <details>
@@ -297,7 +294,7 @@ Punto Switcher и его аналоги работают по одному сл�
 
 ## Поддержать проект
 
-Smart Switcher делает один человек вместе с ИИ: код написан с помощью **Claude Code** и **GPT Astra (Codex)**. Программа бесплатная. Если она экономит вам время, поддержите разработку на **[Boosty](https://boosty.to/smartswitcher/donate)**: донаты оплачивают подписки на эти инструменты, чтобы программа и дальше становилась лучше, и новые языки.
+Smart Switcher делает один человек вместе с ИИ: код написан с помощью **Claude Code** и **GPT Astra (Codex)**. Если программа экономит вам время, поддержите разработку на **[Boosty](https://boosty.to/smartswitcher/donate)**: донаты оплачивают подписки на эти инструменты, чтобы программа и дальше становилась лучше, и новые языки.
 
 ## Об этом репозитории
 
