@@ -12,6 +12,7 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 
 ## Next
 
+- Corrections while you are still in the sentence, without waiting for the full stop: commas, typos and agreement of neighbouring words, as soon as the program is sure.
 - Working in windows of programs run as administrator.
 - Simpler, clearer settings and tray menu.
 - Capital letters in names and places («москва» → «Москва»).
