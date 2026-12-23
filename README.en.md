@@ -17,7 +17,7 @@
 
 # Smart Switcher fixes your mistakes as you type
 
-> **Public beta 0.1.5.** Everything important works day to day, but rough edges are possible. Found a bug? Tell us in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
+> **Public beta 0.1.6.** Everything important works day to day, but rough edges are possible. Found a bug? Tell us in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
 
 **Smart Switcher** corrects your text by itself while you type, in everyday Windows apps: no underlines to click, nothing to copy or paste.
 It fixes typos (`recieve` → `receive`) and text typed in the wrong keyboard layout (`ghbdtn` → `привет`, `руддщ` → `hello`).
@@ -162,8 +162,8 @@ It does not switch between two Latin layouts (for example German and English): t
 **Requirements:** Windows 10 or 11, 64-bit.
 
 **Files on the release page:**
-- `SmartSwitcher-0.1.5-setup.exe` — to install;
-- `SmartSwitcher-0.1.5-update.exe` — to update (the app downloads it itself);
+- `SmartSwitcher-0.1.6-setup.exe` — to install;
+- `SmartSwitcher-0.1.6-update.exe` — to update (the app downloads it itself);
 - `SmartSwitcher-0.1.5-data.zip` — the CC BY-SA data as a separate archive; the app does not need it.
 
 On first launch the app shows a short four-step tutorial.
