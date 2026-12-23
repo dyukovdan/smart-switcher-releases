@@ -23,7 +23,7 @@
 ## Key facts
 
 - Platform: Windows 10 and 11, x64. Requires .NET 10 Desktop Runtime; the installer downloads it from Microsoft if missing.
-- Install: one setup file (~26 MB), no administrator rights, installs per user, starts with Windows, checks for updates daily.
+- Install: one setup file (~84 MB), no administrator rights, installs per user, starts with Windows, checks for updates daily.
 - Price: free. Optional donations on Boosty: https://boosty.to/smartswitcher/donate
 - Keyboard layouts: English, Russian, Ukrainian, Spanish, German, French, Italian, Portuguese, Polish, Turkish, Latvian, Lithuanian, Estonian, Hebrew. Layout tables are read from Windows (QWERTZ, AZERTY and others work).
 - Interface languages (16): English, Russian, Ukrainian, Belarusian, German, French, Spanish, Italian, Portuguese, Polish, Turkish, Latvian, Lithuanian, Estonian, Greek, Hebrew.
@@ -39,7 +39,8 @@
 
 ## Links
 
-- [Download the latest version](https://github.com/dyukovdan/smart-switcher-releases/releases/latest): `SmartSwitcher-<version>-setup.exe`
+- [Download the installer, version 0.1.7](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.7/SmartSwitcher-0.1.7-setup.exe) (direct link; the only file a person needs)
+- [Latest release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest): pick `SmartSwitcher-<version>-setup.exe`
 - [README in English](https://github.com/dyukovdan/smart-switcher-releases/blob/main/README.en.md): features, comparison with Grammarly/LanguageTool/Word and Punto/Caramba/Orfo, FAQ
 - [README на русском](https://github.com/dyukovdan/smart-switcher-releases/blob/main/README.md): возможности, сравнение, вопросы и ответы
 - [All releases](https://github.com/dyukovdan/smart-switcher-releases/releases)

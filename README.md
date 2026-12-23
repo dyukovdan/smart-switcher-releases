@@ -3,8 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/latest"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C_%D0%B4%D0%BB%D1%8F_Windows-1c1c1c?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать для Windows"></a>
+  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.7/SmartSwitcher-0.1.7-setup.exe"><img src="assets/download-ru.png" alt="Скачать для Windows" width="420"></a>
 </p>
+
+<p align="center">Нажмите кнопку, и скачается один файл: установщик, 84 МБ. Windows 10 или 11, бесплатно. <a href="#как-установить">Как установить</a></p>
 
 <p align="center">
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/latest"><img src="https://img.shields.io/github/v/release/dyukovdan/smart-switcher-releases?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=2c2c2c" alt="Последняя версия"></a>
@@ -13,7 +15,7 @@
   <img src="https://img.shields.io/badge/%D1%86%D0%B5%D0%BD%D0%B0-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-2c2c2c" alt="Бесплатно">
 </p>
 
-<p align="center"><b>Русский</b> · <a href="README.en.md">English</a> · <a href="ROADMAP.md">План развития</a></p>
+<p align="center"><b>Русский</b> · <a href="README.en.md">English</a> · <a href="docs/ROADMAP.md">План развития</a></p>
 
 # Smart Switcher исправляет ошибки, пока вы печатаете
 
@@ -24,6 +26,23 @@
 А ещё исправляет набранное не в той раскладке: `ghbdtn` → `привет`, `руддщ` → `hello`.
 Всё это работает прямо на компьютере, без интернета: для согласования и запятых у программы свои небольшие нейросети.
 Это бесплатная программа для Windows. Она работает и как корректор русского текста, и как замена Punto Switcher.
+
+## Как установить
+
+1. **[Скачайте установщик](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.7/SmartSwitcher-0.1.7-setup.exe)**. Это один файл, `SmartSwitcher-0.1.7-setup.exe`. Больше ничего скачивать не нужно.
+2. **Откройте скачанный файл** двойным щелчком: он в папке «Загрузки». Если браузер спросит, сохранять ли файл, согласитесь.
+3. **Если Windows показала синее окно**, нажмите «Подробнее», затем «Выполнить в любом случае». Так Windows встречает программы без платной цифровой подписи, у нашей её пока нет.
+4. **Выберите язык и нажимайте «Далее», «Установить» и «Завершить».** Если Windows спросит разрешение, ответьте «Да»: установщик один раз ставит бесплатный компонент Microsoft (.NET), без него программа не запустится. Для этого нужен интернет.
+
+Готово. Программа откроется сама и за четыре шага покажет, как ей пользоваться. Её значок появится внизу справа, возле часов (иногда он спрятан за стрелкой `^`). Дальше печатайте как обычно.
+
+<p align="center">
+  <img src="assets/smartscreen-ru.png" alt="Схема синего окна Windows: сначала нажмите «Подробнее», затем «Выполнить в любом случае»" width="760">
+</p>
+
+**Не получилось?**
+- Синего окна с кнопкой «Подробнее» нет, а Windows 11 всё равно не даёт запустить файл. Скорее всего, включено «Интеллектуальное управление приложениями». Оно блокирует программы без подписи, и [сделать исключение для одной программы нельзя](https://support.microsoft.com/ru-ru/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions). Отключать защиту ради нас не советуем, лучше дождитесь версии в Microsoft Store, мы её готовим.
+- Что-то другое? [Напишите нам](https://github.com/dyukovdan/smart-switcher-releases/issues), лучше со снимком экрана. Поможем.
 
 ## Главное
 
@@ -149,25 +168,14 @@ Punto Switcher и его аналоги работают по одному сл�
 
 **Интерфейс на 16 языках:** English, русский, українська, беларуская, Deutsch, français, español, italiano, português, polski, Türkçe, latviešu, lietuvių, eesti, Ελληνικά, עברית.
 
-## Установка
+## Обновление, удаление и требования
 
-1. Скачайте `SmartSwitcher-<версия>-setup.exe` со страницы **[последней версии](https://github.com/dyukovdan/smart-switcher-releases/releases/latest)**.
-2. Запустите. Права администратора не нужны: программа ставится в профиль пользователя и запускается вместе с Windows.
-3. Печатайте как обычно. Значок в трее открывает настройки; меню открывается у значка, в том числе на экранах с масштабом.
-
-- Нужен **.NET 10 Desktop Runtime**. Если его нет, установщик один раз скачает его с сайта Microsoft и поставит сам (Windows может спросить разрешение).
-- Пока у программы нет цифровой подписи, Windows SmartScreen может показать «Неизвестный издатель». Нажмите «Подробнее» → «Выполнить в любом случае».
 - **Обновления**: раз в день программа проверяет, вышла ли новая версия, и сама ставит её, когда компьютер простаивает. Обновление скачивается только с GitHub и сверяется по контрольной сумме. Можно поставить и сразу, кнопкой «Обновить» в меню значка.
 - **Удаление**: «Параметры Windows» → «Приложения» → SmartSwitcher → «Удалить». Ваш словарь и настройки лежат отдельно в `%APPDATA%\SmartSwitcher`: удалите эту папку, если хотите стереть и их.
 
-**Требования:** Windows 10 или 11, 64-бит.
+**Требования:** Windows 10 или 11, 64-бит. Права администратора нужны только один раз, если на компьютере ещё нет .NET 10 Desktop Runtime.
 
-**Файлы на странице выпуска:**
-- `SmartSwitcher-0.1.7-setup.exe` — для установки;
-- `SmartSwitcher-0.1.7-update.exe` — для обновления (программа скачивает его сама);
-- `SmartSwitcher-0.1.5-data.zip` — данные под CC BY-SA отдельным архивом, для работы программы не нужен.
-
-При первом запуске программа показывает короткое обучение из четырёх шагов.
+**Файлы на [странице выпуска](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** чтобы установить программу, нужен только `SmartSwitcher-0.1.7-setup.exe`. Файл `update.exe` программа скачивает сама, когда обновляется. `data.zip` и Source code для установки не нужны: в первом словари под CC BY-SA, во втором копия этой страницы.
 
 ## Известные ограничения
 
@@ -290,6 +298,6 @@ Smart Switcher делает один человек вместе с ИИ: код
 ## Об этом репозитории
 
 Здесь публикуются готовые установщики: отсюда их скачивают люди и сама программа при обновлении.
-Ошибки и предложения пишите в [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues). Что вышло и что будет дальше — в [плане развития](ROADMAP.md).
+Ошибки и предложения пишите в [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues). Что вышло и что будет дальше — в [плане развития](docs/ROADMAP.md).
 
 <sub>Ключевые слова: переключатель раскладки клавиатуры, автоматическая смена раскладки, альтернатива Punto Switcher, аналог Punto Switcher, Caramba Switcher, Orfo Switcher, исправление раскладки, ghbdtn, исправление опечаток, автозамена, Windows 10, Windows 11, keyboard layout switcher, wrong keyboard layout fix, исправление падежей, расстановка запятых, проверка согласования.</sub>

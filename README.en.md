@@ -3,8 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-1c1c1c?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.7/SmartSwitcher-0.1.7-setup.exe"><img src="assets/download-en.png" alt="Download for Windows" width="420"></a>
 </p>
+
+<p align="center">Click the button to download one file: the installer, 84 MB. Windows 10 or 11, free. <a href="#how-to-install">How to install</a></p>
 
 <p align="center">
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/latest"><img src="https://img.shields.io/github/v/release/dyukovdan/smart-switcher-releases?label=version&color=2c2c2c" alt="Latest version"></a>
@@ -13,7 +15,7 @@
   <img src="https://img.shields.io/badge/price-free-2c2c2c" alt="Free">
 </p>
 
-<p align="center"><a href="README.md">Русский</a> · <b>English</b> · <a href="ROADMAP.en.md">Roadmap</a></p>
+<p align="center"><a href="README.md">Русский</a> · <b>English</b> · <a href="docs/ROADMAP.en.md">Roadmap</a></p>
 
 # Smart Switcher fixes your mistakes as you type
 
@@ -26,6 +28,23 @@ A single press of Shift tidies the whole sentence at the cursor, or the selected
 All of this runs on your PC, offline and without an account. It is free, and it also replaces Punto Switcher.
 
 It is built for people who type in two alphabets, such as English plus Russian, Ukrainian or Hebrew, and forget to switch the layout.
+
+## How to install
+
+1. **[Download the installer](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.7/SmartSwitcher-0.1.7-setup.exe)**. It is one file, `SmartSwitcher-0.1.7-setup.exe`. You don't need to download anything else.
+2. **Open the downloaded file** with a double click: it is in your Downloads folder. If the browser asks whether to keep the file, keep it.
+3. **If Windows shows a blue window**, click "More info", then "Run anyway". Windows does this for apps without a paid digital signature, and ours doesn't have one yet.
+4. **Choose the language, then click "Next", "Install" and "Finish".** If Windows asks for permission, answer "Yes": the installer adds a free Microsoft component (.NET) once, and the app can't start without it. This step needs internet.
+
+Done. The app opens by itself and shows how to use it in four short steps. Its icon appears at the bottom right, near the clock (sometimes hidden behind the `^` arrow). Then just type as usual.
+
+<p align="center">
+  <img src="assets/smartscreen-en.png" alt="Diagram of the blue Windows window: first click More info, then Run anyway" width="760">
+</p>
+
+**Didn't work?**
+- There is no blue window with "More info", but Windows 11 still won't run the file. Most likely Smart App Control is on. It blocks unsigned apps, and [there is no way to allow a single app](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003). We don't recommend turning protection off for us; please wait for the Microsoft Store version, we are preparing it.
+- Something else? [Write to us](https://github.com/dyukovdan/smart-switcher-releases/issues), ideally with a screenshot. We'll help.
 
 ## Highlights
 
@@ -148,25 +167,14 @@ It does not switch between two Latin layouts (for example German and English): t
 
 **Interface in 16 languages:** English, русский, українська, беларуская, Deutsch, français, español, italiano, português, polski, Türkçe, latviešu, lietuvių, eesti, Ελληνικά, עברית.
 
-## Install
+## Updates, uninstall and requirements
 
-1. Download `SmartSwitcher-<version>-setup.exe` from the **[latest release](https://github.com/dyukovdan/smart-switcher-releases/releases/latest)**.
-2. Run it. No administrator rights needed: it installs into your user profile and starts with Windows.
-3. Type as usual. The tray icon opens the settings; its menu opens next to the icon, on scaled screens too.
-
-- Requires the **.NET 10 Desktop Runtime**. If it is missing, the installer downloads it from Microsoft once and installs it (Windows may ask for permission).
-- The app is not code-signed yet, so Windows SmartScreen may say "Unknown publisher". Click "More info" → "Run anyway".
 - **Updates**: once a day the app checks for a new version and installs it by itself while the PC is idle. Updates are downloaded only from GitHub and verified by checksum. You can also install it right away with "Update" in the tray menu.
 - **Uninstall**: Windows Settings → Apps → SmartSwitcher → Uninstall. Your dictionary and settings live in `%APPDATA%\SmartSwitcher`; delete that folder to remove them too.
 
-**Requirements:** Windows 10 or 11, 64-bit.
+**Requirements:** Windows 10 or 11, 64-bit. Administrator rights are needed only once, if the PC does not have the .NET 10 Desktop Runtime yet.
 
-**Files on the release page:**
-- `SmartSwitcher-0.1.7-setup.exe` — to install;
-- `SmartSwitcher-0.1.7-update.exe` — to update (the app downloads it itself);
-- `SmartSwitcher-0.1.5-data.zip` — the CC BY-SA data as a separate archive; the app does not need it.
-
-On first launch the app shows a short four-step tutorial.
+**Files on the [release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** to install the app you only need `SmartSwitcher-0.1.7-setup.exe`. The app downloads `update.exe` by itself when it updates. You don't need `data.zip` or Source code to install: the first holds CC BY-SA dictionaries, the second is a copy of this page.
 
 ## Known limitations
 
@@ -277,6 +285,6 @@ Smart Switcher is made by one person together with AI: the code is written with 
 ## About this repository
 
 This repository publishes the installers: people download them here, and the app downloads updates from here.
-Report bugs and ideas in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues). What has shipped and what comes next is in the [roadmap](ROADMAP.en.md).
+Report bugs and ideas in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues). What has shipped and what comes next is in the [roadmap](docs/ROADMAP.en.md).
 
 <sub>Keywords: keyboard layout switcher, automatic keyboard layout switching, wrong keyboard layout fix, Punto Switcher alternative, Caramba Switcher alternative, Orfo Switcher, Russian English keyboard, Cyrillic Latin, typo correction, autocorrect for Windows, text expander, Windows 10, Windows 11, Russian grammar checker, comma placement.</sub>
