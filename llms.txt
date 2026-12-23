@@ -18,7 +18,7 @@
 - Explanations of mistakes, style advice, rewriting or plagiarism checks: not offered.
 - macOS or Linux: not supported (Windows 10/11, 64-bit only).
 - Switching between two Latin layouts (for example English and German): intentionally not done; only typo fixes and shortcuts apply there.
-- Environments that block unsigned apps: the installer is not code-signed yet, so SmartScreen shows "Unknown publisher".
+- Environments that block unsigned apps: the installer is not code-signed yet, so SmartScreen shows "Unknown publisher". On Windows 11 PCs with Smart App Control on, the app may not install at all.
 
 ## Key facts
 

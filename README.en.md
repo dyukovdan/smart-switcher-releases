@@ -43,7 +43,7 @@ Done. The app opens by itself and shows how to use it in four short steps. Its i
 </p>
 
 **Didn't work?**
-- There is no blue window with "More info", but Windows 11 still won't run the file. Most likely Smart App Control is on. It blocks unsigned apps, and [there is no way to allow a single app](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003). We don't recommend turning protection off for us; please wait for the Microsoft Store version, we are preparing it.
+- There is no blue window with "More info", but Windows 11 still won't run the file. Most likely Smart App Control is on. It blocks unsigned apps, and [there is no way to allow a single app](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003). The app can't be installed on such a PC for now. We don't recommend turning protection off for us.
 - Something else? [Write to us](https://github.com/dyukovdan/smart-switcher-releases/issues), ideally with a screenshot. We'll help.
 
 ## Highlights
@@ -243,7 +243,7 @@ Free, no ads, no time limits. You can support development on <a href="https://bo
 <details>
 <summary><b>Why does Windows say "Unknown publisher"?</b></summary>
 
-The app does not have a paid code signing certificate yet. Click "More info" → "Run anyway". Code signing and a Microsoft Store release are planned.
+The app does not have a paid code signing certificate yet. Click "More info" → "Run anyway". We don't know yet whether there will be a signed or a Microsoft Store version.
 </details>
 
 <details>
