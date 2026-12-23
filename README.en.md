@@ -42,6 +42,8 @@ Done. The app opens by itself and shows how to use it in four short steps. Its i
   <img src="assets/smartscreen-en.png" alt="Diagram of the blue Windows window: first click More info, then Run anyway" width="760">
 </p>
 
+> **Why does Windows show a warning?** The app is free and made by one person. It has no paid signature. We wanted to publish it in the Microsoft Store, where signing is free, but Microsoft rejected the developer account and did not give a reason. Other developers, including some from Russia, report the same kind of rejection ([example](https://learn.microsoft.com/en-us/answers/questions/6052127/individual-store-developer-account-country-russia), [another one](https://learn.microsoft.com/en-us/answers/questions/6038992/individual-microsoft-store-developer-verification)). We think this is unfair, have asked Microsoft to review the decision and are waiting for a reply. For now you have to click one extra button: "More info" → "Run anyway". Sorry for the inconvenience.
+
 **Didn't work?**
 - There is no blue window with "More info", but Windows 11 still won't run the file. Most likely Smart App Control is on. It blocks unsigned apps, and [there is no way to allow a single app](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003). The app can't be installed on such a PC for now. We don't recommend turning protection off for us.
 - Something else? [Write to us](https://github.com/dyukovdan/smart-switcher-releases/issues), ideally with a screenshot. We'll help.
@@ -243,7 +245,7 @@ Free, no ads, no time limits. You can support development on <a href="https://bo
 <details>
 <summary><b>Why does Windows say "Unknown publisher"?</b></summary>
 
-The app does not have a paid code signing certificate yet. Click "More info" → "Run anyway". We don't know yet whether there will be a signed or a Microsoft Store version.
+The app does not have a paid code signing certificate yet. Click "More info" → "Run anyway". Why there is no signature is explained in <a href="#how-to-install">the install steps</a>.
 </details>
 
 <details>
