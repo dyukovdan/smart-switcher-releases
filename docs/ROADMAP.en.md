@@ -9,9 +9,6 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 ## In progress
 
 - **More accurate Russian word agreement** (case, gender, verb): one shared model for agreement and the letter «ё», with context from neighbouring sentences.
-- **Layout by meaning:** `ghbdtn` → «привет», while nicknames, code, passwords and English words inside a Russian phrase stay as typed.
-- **A «ё» setting:** "use ё", "always е" or "leave as typed".
-- **Plain text boxes in Edge and other browsers:** corrections should work the same everywhere.
 
 ## Next
 
@@ -36,6 +33,13 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 The order within each section may change.
 
 ## Shipped
+
+**0.1.7**
+- A «ё» setting: use «ё», always write «е», or leave as typed.
+- Layout chosen by the meaning of the whole phrase: English words, names and abbreviations inside Russian text stay as typed.
+- Changing a word mid-sentence adjusts the words around it («Дом была очень красивая» → «Дом был очень красивый»).
+- Agreement fixes arrive right after you release the key and don't interrupt your typing.
+- Corrections also work in plain text boxes in Chrome, Edge and other Chromium browsers.
 
 **0.1.6**
 - The cursor no longer jumps when the program fixes text behind it.
