@@ -20,11 +20,13 @@
 
 > **Public beta 0.1.7.** Everything important works day to day, but rough edges are possible. Found a bug? Tell us in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
 
+**A small AI that lives on your PC and fixes your Russian as you type.** Plus typos and the wrong keyboard layout, in English too. No internet, no account.
+
 **Smart Switcher** corrects your text by itself while you type, in everyday Windows apps: no underlines to click, nothing to copy or paste.
 It fixes typos (`recieve` → `receive`) and text typed in the wrong keyboard layout (`ghbdtn` → `привет`, `руддщ` → `hello`).
 In Russian it also fixes grammar: word agreement (case, gender, verb: «купил новую квартира» → «купил новую квартиру») and commas. **Grammar and commas are Russian only for now.**
 A single press of Shift tidies the whole sentence at the cursor, or the selected text. Double Shift puts it back.
-All of this runs on your PC, offline and without an account. It also replaces Punto Switcher.
+All of this runs on your PC, offline and without an account. It remembers your words and the fixes you undo. It also replaces Punto Switcher.
 
 It is built for people who type in two alphabets, such as English plus Russian, Ukrainian or Hebrew, and forget to switch the layout.
 
@@ -60,6 +62,19 @@ Optional: word suggestions and phrase continuation by a neural network (off by d
 <p align="center">
   <img src="assets/demo-en.gif" alt="Smart Switcher in action: ghbdtn becomes привет, the typo recieve becomes receive, the Pause key undoes a fix" width="760">
 </p>
+
+## Its own AI, not someone else's server
+
+AI writing tools usually live on a server: you send your text there and wait. This one works the other way round.
+
+- **It is on your PC.** It installs with the app and works offline.
+- **It is small and does one job.** The word agreement model is about 37 MB. It doesn't chat or rewrite your text, it picks the right form of a word.
+- **We trained it ourselves.** The agreement model was trained for Smart Switcher. The comma model is based on the open RUPunct_small and fine-tuned by us.
+- **You have the last word.** Double Shift undoes a fix, and the app remembers it.
+
+For now this AI handles Russian grammar and commas. English gets typo and layout fixes.
+
+The AI is the same for everyone and does not train on your text. What is personal is your dictionary and the memory of your undos, and both stay on your PC. Text goes online only if you turn on cloud fixes yourself; they are off by default.
 
 ## How it differs from grammar checkers
 
