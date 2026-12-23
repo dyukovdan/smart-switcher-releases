@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/price-free-2c2c2c" alt="Free">
 </p>
 
-<p align="center"><a href="README.md">Русский</a> · <b>English</b></p>
+<p align="center"><a href="README.md">Русский</a> · <b>English</b> · <a href="ROADMAP.en.md">Roadmap</a></p>
 
 # Smart Switcher fixes your mistakes as you type
 
@@ -277,6 +277,6 @@ Smart Switcher is made by one person together with AI: the code is written with 
 ## About this repository
 
 This repository publishes the installers: people download them here, and the app downloads updates from here.
-Report bugs and ideas in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
+Report bugs and ideas in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues). What has shipped and what comes next is in the [roadmap](ROADMAP.en.md).
 
 <sub>Keywords: keyboard layout switcher, automatic keyboard layout switching, wrong keyboard layout fix, Punto Switcher alternative, Caramba Switcher alternative, Orfo Switcher, Russian English keyboard, Cyrillic Latin, typo correction, autocorrect for Windows, text expander, Windows 10, Windows 11, Russian grammar checker, comma placement.</sub>

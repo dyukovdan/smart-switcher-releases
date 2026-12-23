@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/%D1%86%D0%B5%D0%BD%D0%B0-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-2c2c2c" alt="Бесплатно">
 </p>
 
-<p align="center"><b>Русский</b> · <a href="README.en.md">English</a></p>
+<p align="center"><b>Русский</b> · <a href="README.en.md">English</a> · <a href="ROADMAP.md">План развития</a></p>
 
 # Smart Switcher исправляет ошибки, пока вы печатаете
 
@@ -290,6 +290,6 @@ Smart Switcher делает один человек вместе с ИИ: код
 ## Об этом репозитории
 
 Здесь публикуются готовые установщики: отсюда их скачивают люди и сама программа при обновлении.
-Ошибки и предложения пишите в [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
+Ошибки и предложения пишите в [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues). Что вышло и что будет дальше — в [плане развития](ROADMAP.md).
 
 <sub>Ключевые слова: переключатель раскладки клавиатуры, автоматическая смена раскладки, альтернатива Punto Switcher, аналог Punto Switcher, Caramba Switcher, Orfo Switcher, исправление раскладки, ghbdtn, исправление опечаток, автозамена, Windows 10, Windows 11, keyboard layout switcher, wrong keyboard layout fix, исправление падежей, расстановка запятых, проверка согласования.</sub>
