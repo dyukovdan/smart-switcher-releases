@@ -221,8 +221,8 @@ Based on the vendors' public descriptions and user reviews as of December 2026. 
 
 Full text: [privacy policy](PRIVACY.md).
 
-- What you type is not logged and not sent anywhere. No telemetry. In the app's own log, typed text is hidden: only its length is written.
-- The app itself goes online only for the daily update check on GitHub and to download updates, and, if you ask for it, to download the neural network model. Agreement and commas by our own model work offline.
+- What you type is not logged and not sent anywhere. In the app's own log, typed text is hidden: only its length is written.
+- The app itself goes online for the daily update check on GitHub, to download updates and to [count active users](PRIVACY.md#counting-active-users): it opens a dated file link on GitHub, with no ID, and you can turn this off in "About". If you ask for it, the app also downloads the neural network model. Agreement and commas by our own model work offline.
 - Cloud fixes are off by default. If you turn them on, the sentence goes to ChatGPT (Codex) under your subscription (or to another service you choose): when you press Shift, and also without it while you type, if a finished sentence has words the app does not know, or if after you change a word in the middle the app finds nothing to adjust by itself. Passwords, terminals and excluded apps are never sent.
 - What the app has learned (single words, undone fixes, per-app stats) is in `%APPDATA%\SmartSwitcher\profile.json`. Delete it to reset learning. If you turn on word suggestions, their memory (words and how often they go together) is kept in the same folder.
 

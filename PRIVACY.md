@@ -4,7 +4,7 @@
 
 Smart Switcher corrects text as you type in Windows. To do that it has to read what you type, so this page explains exactly what happens to that text.
 
-**In short:** your text is processed on your computer. The app has no account, no ads, no analytics and no telemetry. The developer does not receive what you type or anything else from the app.
+**In short:** your text is processed on your computer. The app has no account and no ads. The developer never receives what you type. The only thing counted is how many people use the app, without any ID; see [Counting active users](#counting-active-users). You can turn that off.
 
 ## What the app reads
 
@@ -28,14 +28,26 @@ In the app's data folder, under your Windows account:
 
 None of this is sent to the developer.
 
-## When data leaves your computer
+## Counting active users
 
-Only if you turn on one of these options. Both are off by default.
+Starting with version 0.1.8, the app helps count how many people use it. It requests a link to a small marker file on our GitHub releases page:
+
+- once a day, and once more in each new week and month: a file with that date, week or month in its name;
+- once a month: a file with the interface language in its name;
+- after an update: a file belonging to that version.
+
+The requests are spread over the day. GitHub counts how many times each link was opened, and that total is all the developer sees. The request contains no text, no name, no account and no ID of you or your computer, so requests cannot be linked to each other or to you by the developer. Like any site, GitHub sees your IP address; it does not pass it to us. The totals are public.
+
+To turn it off, open the settings, go to "About" and switch off "Count me among users". In the GitHub version it is also off when update checks are off.
+
+## When text or other data leaves your computer
+
+Your text leaves the computer only if you turn on cloud correction. Both options below are off by default.
 
 - **Cloud correction.** The sentence being corrected, or the text you selected, is sent to the service you choose: ChatGPT (Codex) or Claude through your own subscription, or another service by your API key. This happens when you press Shift, and also while you type if the app cannot fix a finished sentence by itself. That service handles the text under its own privacy policy. Turn the option off in the settings to stop it.
 - **Phrase continuation by a neural network.** The app downloads the engine from GitHub and the model from Hugging Face. Those sites see your IP address, as with any download. The model then runs on your computer and your text is not sent.
 
-The version installed from GitHub also checks GitHub once a day for updates; no text or identifiers are included in the request. The Microsoft Store version is updated by the Store. Microsoft may give the developer aggregate statistics such as install counts and crash reports.
+The version installed from GitHub also checks GitHub once a day for updates; no text or identifiers are included in that request. The Microsoft Store version is updated by the Store. Microsoft may give the developer aggregate statistics such as install counts and crash reports.
 
 The "Support" and "Report a bug" buttons open Boosty and GitHub in your browser; those sites have their own policies.
 
@@ -59,7 +71,7 @@ If the policy changes, the new text and its date appear on this page. Questions:
 
 Smart Switcher исправляет текст в Windows, пока вы печатаете. Для этого программе нужно читать набранное, поэтому здесь точно описано, что с этим текстом происходит.
 
-**Коротко:** текст обрабатывается на вашем компьютере. В программе нет учётной записи, рекламы, аналитики и телеметрии. Разработчик не получает ни набранный текст, ни другие данные из программы.
+**Коротко:** текст обрабатывается на вашем компьютере. В программе нет учётной записи и рекламы. Разработчик никогда не получает набранный текст. Считается только общее число пользователей, без какого-либо номера, см. [Подсчёт активных пользователей](#подсчёт-активных-пользователей). Это можно отключить.
 
 ## Что программа читает
 
@@ -83,14 +95,26 @@ Smart Switcher исправляет текст в Windows, пока вы печ�
 
 Разработчику ничего из этого не отправляется.
 
-## Когда данные покидают компьютер
+## Подсчёт активных пользователей
 
-Только если вы сами включите одну из этих функций. Обе по умолчанию выключены.
+Начиная с версии 0.1.8 программа помогает посчитать, сколько людей ею пользуется. Она обращается по ссылке к маленькому файлу-отметке на нашей странице выпусков GitHub:
+
+- раз в день и ещё по разу в каждую новую неделю и месяц: файл с этой датой, неделей или месяцем в имени;
+- раз в месяц: файл с языком интерфейса в имени;
+- после обновления: файл этой версии.
+
+Обращения разнесены по времени. GitHub считает, сколько раз открыли каждую ссылку, и разработчик видит только это общее число. В обращении нет текста, имени, учётной записи и какого-либо номера, вашего или компьютера, поэтому разработчик не может связать обращения между собой или с вами. Как любой сайт, GitHub видит ваш IP-адрес, нам он его не передаёт. Общие числа открыты для всех.
+
+Чтобы отключить подсчёт, откройте в настройках раздел «О программе» и выключите «Считать меня среди пользователей». В версии с GitHub он выключен и тогда, когда выключена проверка обновлений.
+
+## Когда текст или другие данные покидают компьютер
+
+Текст уходит с компьютера, только если вы включите облачную правку. Обе функции ниже по умолчанию выключены.
 
 - **Облачная правка.** Исправляемое предложение или выделенный текст отправляется в выбранный вами сервис: ChatGPT (Codex) или Claude по вашей подписке либо другой сервис по вашему ключу API. Это происходит по нажатию Shift, а также во время набора, если программа не может сама исправить законченное предложение. Сервис обрабатывает текст по своей политике конфиденциальности. Чтобы прекратить отправку, выключите функцию в настройках.
 - **Продолжение фразы нейросетью.** Программа скачивает движок с GitHub и модель с Hugging Face. Эти сайты видят ваш IP-адрес, как при любом скачивании. Дальше модель работает на вашем компьютере, текст никуда не отправляется.
 
-Версия с GitHub раз в день проверяет там обновления; ни текста, ни идентификаторов в запросе нет. Версию из Microsoft Store обновляет сам Store. Microsoft может передавать разработчику сводную статистику, например число установок и отчёты о сбоях.
+Версия с GitHub раз в день проверяет там обновления; ни текста, ни идентификаторов в этом запросе нет. Версию из Microsoft Store обновляет сам Store. Microsoft может передавать разработчику сводную статистику, например число установок и отчёты о сбоях.
 
 Кнопки «Поддержать» и «Сообщить об ошибке» открывают в браузере Boosty и GitHub; у этих сайтов свои правила.
 
