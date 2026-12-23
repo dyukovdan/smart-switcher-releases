@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.7/SmartSwitcher-0.1.7-setup.exe"><img src="assets/download-ru.png" alt="Скачать для Windows" width="420"></a>
+  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.8/SmartSwitcher-0.1.8-setup.exe"><img src="assets/download-ru.png" alt="Скачать для Windows" width="420"></a>
 </p>
 
 <p align="center">Нажмите кнопку, и скачается один файл: установщик, 84 МБ. Подходит для Windows 10 и 11. <a href="#как-установить">Как установить</a></p>
@@ -18,7 +18,7 @@
 
 # Smart Switcher исправляет ошибки, пока вы печатаете
 
-> **Публичная бета 0.1.7.** Всё основное работает каждый день, но возможны шероховатости. Нашли ошибку — напишите в [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
+> **Публичная бета 0.1.8.** Всё основное работает каждый день, но возможны шероховатости. Нашли ошибку — напишите в [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
 
 **Smart Switcher** прямо при наборе согласует слова в русском тексте (падеж, род, глагол: «купил новую квартира» → «купил новую квартиру»), ставит запятые и исправляет опечатки.
 Одно нажатие Shift приводит в порядок всё предложение у курсора или выделенный текст.
@@ -28,7 +28,7 @@ Smart Switcher работает и как корректор русского т
 
 ## Как установить
 
-1. **[Скачайте установщик](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.7/SmartSwitcher-0.1.7-setup.exe)**. Это один файл, `SmartSwitcher-0.1.7-setup.exe`. Больше ничего скачивать не нужно.
+1. **[Скачайте установщик](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.1.8/SmartSwitcher-0.1.8-setup.exe)**. Это один файл, `SmartSwitcher-0.1.8-setup.exe`. Больше ничего скачивать не нужно.
 2. **Откройте скачанный файл** двойным щелчком: он в папке «Загрузки». Если браузер спросит, сохранять ли файл, согласитесь.
 3. **Если Windows показала синее окно**, нажмите «Подробнее», затем «Выполнить в любом случае». Так Windows встречает программы без платной цифровой подписи, у нашей её пока нет.
 4. **Выберите язык и нажимайте «Далее», «Установить» и «Завершить».** Если Windows спросит разрешение, ответьте «Да»: установщик один раз ставит бесплатный компонент Microsoft (.NET), без него программа не запустится. Для этого нужен интернет.
@@ -175,7 +175,7 @@ Punto Switcher и его аналоги работают по одному сл�
 
 **Требования:** Windows 10 или 11, 64-бит. Права администратора нужны только один раз, если на компьютере ещё нет .NET 10 Desktop Runtime.
 
-**Файлы на [странице выпуска](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** чтобы установить программу, нужен только `SmartSwitcher-0.1.7-setup.exe`. Файл `update.exe` программа скачивает сама, когда обновляется. `data.zip` и Source code для установки не нужны: в первом словари под CC BY-SA, во втором копия этой страницы.
+**Файлы на [странице выпуска](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** чтобы установить программу, нужен только `SmartSwitcher-0.1.8-setup.exe`. Файл `update.exe` программа скачивает сама, когда обновляется. `data.zip` и Source code для установки не нужны: в первом словари под CC BY-SA, во втором копия этой страницы.
 
 ## Известные ограничения
 
