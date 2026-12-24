@@ -10,12 +10,6 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 
 - **More accurate Russian word agreement** (case, gender, verb): one shared model for agreement and the letter «ё», with context from neighbouring sentences.
 - Corrections while you are still in the sentence, without waiting for the full stop: commas, typos and agreement of neighbouring words, as soon as the program is sure.
-- Fixing the last sentence before it is sent with Enter.
-- Words typed stuck together or split apart («чтоэто» → «что это», «при шла» → «пришла»).
-- More Russian grammar rules: compound adjectives («тёмно-синий»), «н» and «нн», «не» and «ни», dashes, required case after words like «согласно».
-- English error correction with our own rules; British and American spelling are both kept as you write them.
-- Next-word suggestions already in the right form, with a capital letter at the start of a sentence.
-- Remembering your names and how you write about yourself (купил or купила).
 - Undoing a correction with Backspace right after it.
 - Capital letters in names and places («москва» → «Москва»).
 - Automatic expansion of common abbreviations («итд» → «и т. д.»), which you can turn off.
@@ -38,6 +32,18 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 The order within each section may change.
 
 ## Shipped
+
+**0.2.0**
+- English is corrected with our own rules and dictionaries: typos, word forms, grammar. British and American spelling are both kept.
+- In Russian, our own model picks the typo fix and the word form from the whole sentence.
+- Words typed stuck together or split apart: «чтоэто» → «что это», «при шла» → «пришла».
+- More Russian grammar rules: «тёмно-синий», «н» and «нн», «не» and «ни», dashes, required case.
+- The program remembers how you write about yourself (купил or купила) and leaves names you often type alone.
+- Correct text is changed less often: names, rare and borrowed words, emoticons and Latin commands stay as typed.
+- The last sentence is fixed before Enter, without delaying the send.
+- Next-word suggestions already in the right form; Ctrl+Delete removes a suggested word.
+- Abbreviations can insert the clipboard, your name and a cursor position.
+- After an update the program starts again by itself.
 
 **0.1.9**
 - Each kind of correction can be turned off on its own: layout, typos, word endings and agreement, punctuation.
