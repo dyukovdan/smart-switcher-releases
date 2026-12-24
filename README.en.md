@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-en.png" alt="Smart Switcher fixes your mistakes as you type: typos, wrong keyboard layout, and Russian grammar and commas. For Windows" width="100%">
+  <img src="assets/banner-en.png" alt="Smart Switcher fixes your mistakes as you type, in English, German, Spanish, French and more. For Windows" width="100%">
 </p>
 
 <p align="center">
@@ -20,15 +20,19 @@
 
 > **Public beta 0.1.9.** Everything important works day to day, but rough edges are possible. Found a bug? Tell us in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
 
-**A small AI that lives on your PC and fixes your Russian as you type.** Plus typos and the wrong keyboard layout, in English too. No internet, no account.
+**Typos disappear while you type, in the app you are already in.** No underlines to click, nothing to copy or paste, no internet, no account.
 
-**Smart Switcher** corrects your text by itself while you type, in everyday Windows apps: no underlines to click, nothing to copy or paste.
-It fixes typos (`recieve` → `receive`) and text typed in the wrong keyboard layout (`ghbdtn` → `привет`, `руддщ` → `hello`).
-In Russian it also fixes grammar: word agreement (case, gender, verb: «купил новую квартира» → «купил новую квартиру») and commas. **Grammar and commas are Russian only for now.**
-A single press of Shift tidies the whole sentence at the cursor, or the selected text. Double Shift puts it back.
-All of this runs on your PC, offline and without an account. It remembers your words and the fixes you undo. It also replaces Punto Switcher.
+| Language | You type | You get |
+|---|---|---|
+| English | `recieve` | `receive` |
+| German | `wahrscheinlcih` | `wahrscheinlich` |
+| Spanish | `gracais` | `gracias` |
+| French | `bonjuor` | `bonjour` |
 
-It is built for people who type in two alphabets, such as English plus Russian, Ukrainian or Hebrew, and forget to switch the layout.
+It also works in Italian, Portuguese, Polish, Turkish and [other languages](#languages). The app picks up the keyboard layouts you have in Windows, so there is nothing to set up.
+A single press of Shift tidies the whole sentence at the cursor, or the selected text. Double Shift puts it back, and the app remembers the word you kept.
+
+**Grammar:** in English and the other languages above, it fixes typos only for now. English grammar is [in progress](docs/ROADMAP.en.md). Russian already gets word agreement and commas: see [If you also type in Russian](#if-you-also-type-in-russian).
 
 ## How to install
 
@@ -51,31 +55,16 @@ Done. The app opens by itself and shows how to use it in four short steps. Its i
 
 ## Highlights
 
-- **Fixes typos and wrong layout.** `recieve` → `receive`, `ghbdtn` → `привет`.
-- **Fixes word agreement as you type.** Case, gender and verb form: «купил новую квартира» → «купил новую квартиру». Russian only.
-- **Places commas.** Type «я думаю что он прав» and get «я думаю, что он прав». Also Russian only.
-- **One Shift fixes the sentence** at the cursor, or the selected text. Don't like the result? Double Shift puts it back.
-- **Works in everyday apps:** browsers, messengers, Notepad++, Claude. It is careful not to break passwords, terminal commands or links, and in terminals and code editors agreement and commas are off while you type.
+- **Fixes typos by itself.** `recieve` → `receive`, `definately` → `definitely`, `Informtion` → `Information`. It only touches a word that does not exist in the language and has one clear correction.
+- **Several languages, one app.** Write an email in English, the next one in German or Spanish: each language has its own dictionary.
+- **One Shift fixes the sentence** at the cursor, or the selected text.
+- **You have the last word.** Double Shift undoes a fix, even if you have typed a few more words since. The word goes to your personal dictionary, and the app leaves it alone from then on.
+- **You choose what it fixes.** Typos, capital letters, punctuation and layout can be turned on and off separately.
+- **Your text stays on your PC.** It works offline. Text goes online only if you turn on cloud fixes yourself; they are off by default.
+- **Works in everyday apps:** browsers, messengers, Notepad++, Claude. It is careful not to break passwords, terminal commands or links.
+- **Text shortcuts.** For example, set `thx` to become `thanks`.
 
 Optional: word suggestions and phrase continuation by a neural network (off by default).
-
-<p align="center">
-  <img src="assets/demo-en.gif" alt="Smart Switcher in action: ghbdtn becomes привет, the typo recieve becomes receive, the Pause key undoes a fix" width="760">
-</p>
-
-## Its own AI, not someone else's server
-
-AI writing tools usually live on a server: you send your text there and wait. This one works the other way round.
-
-- **It is on your PC.** It installs with the app and works offline.
-- **It is small and does one job.** The word agreement model is about 37 MB. It doesn't chat or rewrite your text, it picks the right form of a word.
-- **We trained it ourselves.** The agreement model was trained for Smart Switcher. The comma model is based on the open RUPunct_small and fine-tuned by us.
-- **You have the last word.** Double Shift undoes a fix, even if you have typed a few more words since. The word goes to your personal dictionary, and the app leaves it alone from then on.
-- **You choose what it fixes.** Layout, typos, word endings, punctuation and capital letters can be turned on and off separately.
-
-For now this AI handles Russian grammar and commas. English gets typo and layout fixes.
-
-The AI is the same for everyone and does not train on your text. What is personal is your dictionary and the memory of your undos, and both stay on your PC. Text goes online only if you turn on cloud fixes yourself; they are off by default.
 
 ## How it differs from grammar checkers
 
@@ -86,65 +75,23 @@ Grammarly, LanguageTool and Word underline a mistake and wait for you to pick a 
 | How it corrects | by itself, as you type | underlines, you accept | underlines, you accept | underlines, you accept |
 | Where it works | everyday Windows apps | browsers, Windows, Mac, phones | browsers, Word, some Windows apps | Word |
 | Your text | stays on your PC (cloud fixes are off by default) | goes to the service | goes to the service, or to your own server | depends on your settings |
-| English grammar | — typos only | ✅ | ✅ | ✅ |
-| Russian agreement and commas | ✅ | no Russian | partly | partly |
-| Wrong keyboard layout (`ghbdtn`) | ✅ | — | — | — |
+| English grammar | not yet, typos only | ✅ | ✅ | ✅ |
 | Explanations and style advice | — | ✅ | ✅ | ✅ |
 
-If you write only in English and want grammar and style advice, Grammarly or LanguageTool will suit you better. Smart Switcher is for people who write in Russian, or type in two alphabets, and want mistakes gone without clicking.
+If you want English grammar and style advice today, Grammarly or LanguageTool will suit you better. Smart Switcher is for people who want typos gone without clicking, in several languages.
 
-We tried 85 new Russian phrases with version 0.1.5 and with the open version of LanguageTool 6.8, offline:
-
-| | Smart Switcher fixed by itself | LanguageTool suggested the right fix |
-|---|---|---|
-| Word agreement | **25 of 30** | 3 of 30, and flagged 8 more without the right fix |
-| Commas | **10 of 15** | 2 of 15, and flagged 3 more without the right fix |
-| Typos | 8 of 10 | **10 of 10** |
-| Correct phrases changed or flagged | 0 of 30 | 0 of 30 |
-
-We wrote the phrases ourselves and the set is small, so treat it as an illustration. [All phrases and results](docs/check-85.md) (in Russian). Other products are described from their own pages as of December 22, 2026; "partly" for LanguageTool comes from this check, for Word from its list of Russian rules.
-
-## How it differs from other layout switchers
-
-Classic switchers decide word by word, so they keep making the same mistakes. Smart Switcher is designed around those complaints.
-
-| What annoys people in classic switchers | What Smart Switcher does |
-|---|---|
-| You have to reread and fix cases and endings yourself | Fixes word agreement as you type: «купил новую квартира» → «купил новую квартиру» (Russian) |
-| The switcher does not add commas | Places commas as you type (Russian) |
-| Fixing a finished sentence means going back and retyping | **A single Shift** tidies the sentence at the cursor or the selected text: typos, and in Russian also word agreement and commas |
-| The same mistake every day | Learns from your undos and manual conversions. Remembers which language you use in each app and in each chat |
-| Undo works only right away, and not always | **Double Shift** undoes a fix even several words later, within 10 seconds, and remembers that word |
-| Passwords and logins get mangled (login → Tab → password → Enter) | Never touches a single word before Enter or Tab. Skips password-like strings and Windows password fields. KeePass, 1Password and Bitwarden are excluded by default |
-| Commands, flags and paths break in the terminal or the code editor | Terminals and code editors (Windows Terminal, PowerShell, cmd, VS Code, JetBrains) run in careful mode by default: `ls -la`, `./build.sh`, `C:\Users` stay as typed |
-| Links and emails get converted | `https://…`, `user@mail.com`, paths and file names are never touched |
-| `KPI` in the middle of a Russian sentence turns into `ЛЗШ` | Leaves Latin acronyms alone |
-| Gets in the way in games | Does nothing in full-screen games and presentations |
-| Converting a selection wipes the clipboard | Restores the previous clipboard contents |
-| Logs everything you type | Keeps no log of what you type and sends no text (cloud fixes are off until you turn them on). Only what the app has learned stays on your PC |
+Other products are described from their own pages as of December 22, 2026.
 
 ## Features
 
-**Wrong layout fixes**
-- Fixes a word typed in the wrong layout as soon as you press Space or a punctuation key.
-- Fixes a short first word retroactively once the sentence language is clear: `d ujhjl` → `в город`.
-- Settles ambiguous words (`vs`/`мы`, `d`/`в`) by the language of the neighbouring words.
-- **Ctrl+Pause** converts the whole last phrase. Obviously correct words like `KPI` stay. Press again to undo.
-
 **Typos**
 - Fixes one error per word: a missing, extra or swapped letter, or a neighbouring key.
-- Knows common persistent misspellings: `recieve` → `receive`, `definately` → `definitely`, `здраствуйте` → `здравствуйте`.
+- Knows common persistent misspellings: `recieve` → `receive`, `definately` → `definitely`.
 - Only touches a word that does not exist in the language and has one clear correction.
 
-**Agreement, commas and fixing a phrase**
-- Word agreement and commas work as you type, right after install: no suggestions or large neural network needed. After each word and full stop, what you have just typed is checked.
-- Change a word in the middle of a sentence and the neighbouring forms adjust to it.
-- Not active while typing in terminals and code editors.
-- **A single Shift** fixes the sentence at the cursor: typos, word endings (Russian «купил новую квартира» → «купил новую квартиру»), commas. Select text first to fix just the selection. Double Shift puts it back.
-- **Word agreement** (case, gender, verb) is handled by our own small neural network right on your PC: about 37 MB, no internet. Rules suggest the options and the model picks one. In our tests it fixes about three quarters of agreement errors and almost never touches correct text.
-- **Commas** are placed by our own on-device model (based on RUPunct_small). It is cautious: no more unwanted commas than the rules alone would add.
-- Agreement and commas are for Russian only.
-- As you type: a capital letter at the start of a sentence, «guillemets» instead of straight quotes, a dash instead of a hyphen between words, and the Russian letter ё where it is unambiguous.
+**Fixing a phrase**
+- **A single Shift** fixes the sentence at the cursor. Select text first to fix just the selection. Double Shift puts it back.
+- As you type: a capital letter at the start of a sentence.
 - Optional (off by default): word suggestions, a neural network that continues your phrase (a separate download, from 0.8 GB), and cloud fixes through your own ChatGPT subscription (Codex).
 
 **Learns from your edits**
@@ -164,16 +111,6 @@ Classic switchers decide word by word, so they keep making the same mistakes. Sm
 - After two crashes in a row it starts in safe mode with auto-correction off, and tells you.
 - Settings, exceptions and shortcuts can be saved to one file and loaded back.
 
-## Numbers
-
-Layout correction, measured by automated tests.
-
-| | |
-|---|---|
-| Time to fix a word | about 3 ms |
-| False corrections on the 20,000 most frequent words of each language | 0.01–0.02% |
-| Misses on the same words without sentence context | about 2% (mostly two-letter words that only context can tell apart) |
-
 ## Languages
 
 **Keyboard layouts:** English, Russian, Ukrainian, Spanish, German, French, Italian, Portuguese, Polish, Turkish, Latvian, Lithuanian, Estonian, Hebrew.
@@ -182,23 +119,6 @@ Layout tables (QWERTZ, AZERTY and others) are read from Windows, so national key
 It does not switch between two Latin layouts (for example German and English): the risk of breaking a correct word is higher than the benefit. For those languages the value is typo fixes, shortcuts and switching to and from Cyrillic or Hebrew.
 
 **Interface in 16 languages:** English, русский, українська, беларуская, Deutsch, français, español, italiano, português, polski, Türkçe, latviešu, lietuvių, eesti, Ελληνικά, עברית.
-
-## Updates, uninstall and requirements
-
-- **Updates**: once a day the app checks for a new version and installs it by itself while the PC is idle. Updates are downloaded only from GitHub and verified by checksum. You can also install it right away with "Update" in the tray menu.
-- **Uninstall**: Windows Settings → Apps → SmartSwitcher → Uninstall. Your dictionary and settings live in `%APPDATA%\SmartSwitcher`; delete that folder to remove them too.
-
-**Requirements:** Windows 10 or 11, 64-bit. Administrator rights are needed only once, if the PC does not have the .NET 10 Desktop Runtime yet.
-
-**Files on the [release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** to install the app you only need `SmartSwitcher-0.1.9-setup.exe`. The app downloads `update.exe` by itself when it updates. You don't need `data.zip` or Source code to install: the first holds CC BY-SA dictionaries, the second is a copy of this page.
-
-## Known limitations
-
-- Windows 10 and 11 only.
-- Word agreement and commas work for Russian only.
-- The app does not yet work in windows of programs run as administrator.
-- Not every agreement error gets fixed.
-- The installer is not code-signed yet.
 
 ## Hotkeys
 
@@ -214,7 +134,81 @@ It does not switch between two Latin layouts (for example German and English): t
 
 All hotkeys can be changed in the settings. On a laptop without a Pause key, Ctrl+Shift+Space works well.
 
-## Comparison with other layout switchers
+## If you also type in Russian
+
+Smart Switcher started as a tool for people who type in Russian and English, and Russian is where it does the most.
+
+- **Fixes the wrong keyboard layout:** `ghbdtn` → `привет`, `руддщ` → `hello`. This also works for Ukrainian and Hebrew.
+- **Fixes word agreement as you type.** Case, gender and verb form: «купил новую квартира» → «купил новую квартиру».
+- **Places commas.** Type «я думаю что он прав» and get «я думаю, что он прав».
+- **Replaces Punto Switcher.** See the comparison below.
+
+<p align="center">
+  <img src="assets/demo-en.gif" alt="Smart Switcher in action: ghbdtn becomes привет, the typo recieve becomes receive, the Pause key undoes a fix" width="760">
+</p>
+
+### What it does in Russian
+
+**Wrong layout fixes**
+- Fixes a word typed in the wrong layout as soon as you press Space or a punctuation key.
+- Fixes a short first word retroactively once the sentence language is clear: `d ujhjl` → `в город`.
+- Settles ambiguous words (`vs`/`мы`, `d`/`в`) by the language of the neighbouring words.
+- **Ctrl+Pause** converts the whole last phrase. Obviously correct words like `KPI` stay. Press again to undo.
+
+**Agreement, commas and fixing a phrase**
+- Word agreement and commas work as you type, right after install: no suggestions or large neural network needed. After each word and full stop, what you have just typed is checked.
+- Change a word in the middle of a sentence and the neighbouring forms adjust to it.
+- Not active while typing in terminals and code editors.
+- **A single Shift** fixes the sentence at the cursor: typos, word endings (Russian «купил новую квартира» → «купил новую квартиру»), commas. Select text first to fix just the selection. Double Shift puts it back.
+- **Word agreement** (case, gender, verb) is handled by our own small neural network right on your PC: about 37 MB, no internet. Rules suggest the options and the model picks one. In our tests it fixes about three quarters of agreement errors and almost never touches correct text.
+- **Commas** are placed by our own on-device model (based on RUPunct_small). It is cautious: no more unwanted commas than the rules alone would add.
+- As you type: a capital letter at the start of a sentence, «guillemets» instead of straight quotes, a dash instead of a hyphen between words, and the Russian letter ё where it is unambiguous.
+
+### Its own AI, not someone else's server
+
+AI writing tools usually live on a server: you send your text there and wait. This one works the other way round.
+
+- **It is on your PC.** It installs with the app and works offline.
+- **It is small and does one job.** The word agreement model is about 37 MB. It doesn't chat or rewrite your text, it picks the right form of a word.
+- **We trained it ourselves.** The agreement model was trained for Smart Switcher. The comma model is based on the open RUPunct_small and fine-tuned by us.
+
+For now this AI handles Russian grammar and commas. English gets typo and layout fixes.
+
+The AI is the same for everyone and does not train on your text. What is personal is your dictionary and the memory of your undos, and both stay on your PC. Text goes online only if you turn on cloud fixes yourself; they are off by default.
+
+### A small check on Russian phrases
+
+We tried 85 new Russian phrases with version 0.1.5 and with the open version of LanguageTool 6.8, offline:
+
+| | Smart Switcher fixed by itself | LanguageTool suggested the right fix |
+|---|---|---|
+| Word agreement | **25 of 30** | 3 of 30, and flagged 8 more without the right fix |
+| Commas | **10 of 15** | 2 of 15, and flagged 3 more without the right fix |
+| Typos | 8 of 10 | **10 of 10** |
+| Correct phrases changed or flagged | 0 of 30 | 0 of 30 |
+
+We wrote the phrases ourselves and the set is small, so treat it as an illustration. [All phrases and results](docs/check-85.md) (in Russian). Other products are described from their own pages as of December 22, 2026; "partly" for LanguageTool comes from this check, for Word from its list of Russian rules.
+
+### How it differs from other layout switchers
+
+Classic switchers decide word by word, so they keep making the same mistakes. Smart Switcher is designed around those complaints.
+
+| What annoys people in classic switchers | What Smart Switcher does |
+|---|---|
+| You have to reread and fix cases and endings yourself | Fixes word agreement as you type: «купил новую квартира» → «купил новую квартиру» (Russian) |
+| The switcher does not add commas | Places commas as you type (Russian) |
+| Fixing a finished sentence means going back and retyping | **A single Shift** tidies the sentence at the cursor or the selected text: typos, and in Russian also word agreement and commas |
+| The same mistake every day | Learns from your undos and manual conversions. Remembers which language you use in each app and in each chat |
+| Undo works only right away, and not always | **Double Shift** undoes a fix even several words later, within 10 seconds, and remembers that word |
+| Passwords and logins get mangled (login → Tab → password → Enter) | Never touches a single word before Enter or Tab. Skips password-like strings and Windows password fields. KeePass, 1Password and Bitwarden are excluded by default |
+| Commands, flags and paths break in the terminal or the code editor | Terminals and code editors (Windows Terminal, PowerShell, cmd, VS Code, JetBrains) run in careful mode by default: `ls -la`, `./build.sh`, `C:\Users` stay as typed |
+| Links and emails get converted | `https://…`, `user@mail.com`, paths and file names are never touched |
+| `KPI` in the middle of a Russian sentence turns into `ЛЗШ` | Leaves Latin acronyms alone |
+| Gets in the way in games | Does nothing in full-screen games and presentations |
+| Converting a selection wipes the clipboard | Restores the previous clipboard contents |
+| Logs everything you type | Keeps no log of what you type and sends no text (cloud fixes are off until you turn them on). Only what the app has learned stays on your PC |
+
+### Comparison with other layout switchers
 
 | | Smart Switcher | Punto Switcher | Caramba Switcher | Orfo Switcher |
 |---|---|---|---|---|
@@ -232,6 +226,33 @@ All hotkeys can be changed in the settings. On a laptop without a Pause key, Ctr
 
 Based on the vendors' public descriptions and user reviews as of December 2026. If something is wrong, open an [issue](https://github.com/dyukovdan/smart-switcher-releases/issues) and we will fix it.
 
+## Numbers
+
+Layout correction, measured by automated tests.
+
+| | |
+|---|---|
+| Time to fix a word | about 3 ms |
+| False corrections on the 20,000 most frequent words of each language | 0.01–0.02% |
+| Misses on the same words without sentence context | about 2% (mostly two-letter words that only context can tell apart) |
+
+## Updates, uninstall and requirements
+
+- **Updates**: once a day the app checks for a new version and installs it by itself while the PC is idle. Updates are downloaded only from GitHub and verified by checksum. You can also install it right away with "Update" in the tray menu.
+- **Uninstall**: Windows Settings → Apps → SmartSwitcher → Uninstall. Your dictionary and settings live in `%APPDATA%\SmartSwitcher`; delete that folder to remove them too.
+
+**Requirements:** Windows 10 or 11, 64-bit. Administrator rights are needed only once, if the PC does not have the .NET 10 Desktop Runtime yet.
+
+**Files on the [release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** to install the app you only need `SmartSwitcher-0.1.9-setup.exe`. The app downloads `update.exe` by itself when it updates. You don't need `data.zip` or Source code to install: the first holds CC BY-SA dictionaries, the second is a copy of this page.
+
+## Known limitations
+
+- Windows 10 and 11 only.
+- In English, German, Spanish, French and other languages the app fixes typos, not grammar. Word agreement and commas work for Russian only.
+- The app does not yet work in windows of programs run as administrator.
+- Not every agreement error gets fixed.
+- The installer is not code-signed yet.
+
 ## Privacy
 
 Full text: [privacy policy](PRIVACY.md).
@@ -242,12 +263,6 @@ Full text: [privacy policy](PRIVACY.md).
 - What the app has learned (single words, undone fixes, per-app stats) is in `%APPDATA%\SmartSwitcher\profile.json`. Delete it to reset learning. If you turn on word suggestions, their memory (words and how often they go together) is kept in the same folder.
 
 ## FAQ
-
-<details>
-<summary><b>How is it better than Punto Switcher?</b></summary>
-
-Unlike Punto, it also fixes word agreement and places commas in Russian as you type. Punto decides word by word, mostly by impossible letter combinations. Smart Switcher compares both versions of the word against frequency dictionaries, looks at the language of the neighbouring words, the app and the chat, and learns from your undos. Separate rules protect acronyms, passwords, links and terminal commands. Undo works several words later.
-</details>
 
 <details>
 <summary><b>Are there any ads?</b></summary>
@@ -291,6 +306,12 @@ Not yet, Windows 10 and 11 only.
 Fixing a word takes about 3 ms; the agreement model is about 37 MB. The large phrase-continuation network, if you turn it on, takes at least 1 GB more memory and is unloaded when you are not typing.
 </details>
 
+<details>
+<summary><b>How is it better than Punto Switcher?</b></summary>
+
+Unlike Punto, it also fixes word agreement and places commas in Russian as you type. Punto decides word by word, mostly by impossible letter combinations. Smart Switcher compares both versions of the word against frequency dictionaries, looks at the language of the neighbouring words, the app and the chat, and learns from your undos. Separate rules protect acronyms, passwords, links and terminal commands. Undo works several words later.
+</details>
+
 ## Licenses
 
 The agreement and comma models were trained by the project and belong to it: they may be used only as part of Smart Switcher (`LICENSE.txt`). The CC BY-SA dictionaries and morphology are in a separate archive, `SmartSwitcher-0.1.5-data.zip`, on the release page. Third-party data and models are listed in `THIRD-PARTY-NOTICES.txt` (installed with the app).
@@ -304,4 +325,4 @@ Smart Switcher is made by one person together with AI: the code is written with 
 This repository publishes the installers: people download them here, and the app downloads updates from here.
 Report bugs and ideas in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues). What has shipped and what comes next is in the [roadmap](docs/ROADMAP.en.md).
 
-<sub>Keywords: keyboard layout switcher, automatic keyboard layout switching, wrong keyboard layout fix, Punto Switcher alternative, Caramba Switcher alternative, Orfo Switcher, Russian English keyboard, Cyrillic Latin, typo correction, autocorrect for Windows, text expander, Windows 10, Windows 11, Russian grammar checker, comma placement.</sub>
+<sub>Keywords: autocorrect for Windows, multilingual autocorrect, system-wide spell checker, German Spanish French typo correction, keyboard layout switcher, automatic keyboard layout switching, wrong keyboard layout fix, Punto Switcher alternative, Caramba Switcher alternative, Orfo Switcher, Russian English keyboard, Cyrillic Latin, typo correction, text expander, Windows 10, Windows 11, Russian grammar checker, comma placement.</sub>
