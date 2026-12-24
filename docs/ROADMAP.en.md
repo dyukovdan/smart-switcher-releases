@@ -9,18 +9,21 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 ## In progress
 
 - **More accurate Russian word agreement** (case, gender, verb): one shared model for agreement and the letter «ё», with context from neighbouring sentences.
+- Corrections while you are still in the sentence, without waiting for the full stop: commas, typos and agreement of neighbouring words, as soon as the program is sure.
+- Fixing the last sentence before it is sent with Enter.
+- Words typed stuck together or split apart («чтоэто» → «что это», «при шла» → «пришла»).
+- More Russian grammar rules: compound adjectives («тёмно-синий»), «н» and «нн», «не» and «ни», dashes, required case after words like «согласно».
+- English error correction with our own rules; British and American spelling are both kept as you write them.
+- Next-word suggestions already in the right form, with a capital letter at the start of a sentence.
+- Remembering your names and how you write about yourself (купил or купила).
+- Undoing a correction with Backspace right after it.
+- Capital letters in names and places («москва» → «Москва»).
+- Automatic expansion of common abbreviations («итд» → «и т. д.»), which you can turn off.
+- Typing statistics: your frequent mistakes, frequent words, typing speed.
 
 ## Next
 
-- Corrections while you are still in the sentence, without waiting for the full stop: commas, typos and agreement of neighbouring words, as soon as the program is sure.
 - Working in windows of programs run as administrator.
-- Simpler, clearer settings and tray menu.
-- Capital letters in names and places («москва» → «Москва»).
-- Russian «не», «-то», «-нибудь» written together, apart or hyphenated; «-тся» vs «-ться» by meaning.
-- Next-word suggestions already in the right form.
-- Accidental repeated words («в в» → «в»), while «да да» and «еле еле» stay.
-- Remembering your names and how you write about yourself (купил or купила).
-- Error correction in English.
 
 ## Ideas for later
 
@@ -34,6 +37,14 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 The order within each section may change.
 
 ## Shipped
+
+**0.1.9**
+- Each kind of correction can be turned off on its own: layout, typos, word endings and agreement, punctuation.
+- Double Shift reverts the last correction even after you have typed further; Shift on a word that was just corrected brings back what you typed.
+- Personal dictionary: add or remove a word with one click in the tray menu.
+- Russian «-тся» vs «-ться» by meaning, hyphenated words joined, an accidental repeated short word removed.
+- After you fix a word in the middle of a sentence, the neighbouring words adapt to it.
+- Counting active users only with your consent; your text is never sent.
 
 **0.1.8**
 - Hyphenated Russian words typed with a space («почему то», «кто то», «что нибудь») are joined correctly, and the neighbouring word no longer disappears.
