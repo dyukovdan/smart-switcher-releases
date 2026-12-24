@@ -20,6 +20,7 @@ In the app's data folder, under your Windows account:
 
 - your settings, exceptions and shortcuts;
 - single words the app has learned and corrections you have undone;
+- the grammatical gender you write about yourself in and names you often type, so the app can make words agree with you and with those people;
 - counts of words per language for each app and window (window titles are stored only as a hash);
 - usage counters shown in the app;
 - a technical log of errors and events, with typed text and your Windows user name hidden;
@@ -87,6 +88,7 @@ Smart Switcher исправляет текст в Windows, пока вы печ�
 
 - настройки, исключения и сокращения;
 - отдельные слова, которые программа запомнила, и отменённые вами исправления;
+- род, в котором вы пишете о себе, и имена, которые вы часто пишете: по ним программа согласует слова с вами и с этими людьми;
 - число слов на каждом языке по программам и окнам (заголовки окон хранятся только в виде хеша);
 - счётчики, которые видны в программе;
 - технический журнал ошибок и событий, где набранный текст и имя пользователя Windows скрыты;
