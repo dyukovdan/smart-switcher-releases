@@ -24,6 +24,7 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 ## Next
 
 - Working in windows of programs run as administrator.
+- Indonesian and Malay: interface, typo and grammar correction.
 
 ## Ideas for later
 
