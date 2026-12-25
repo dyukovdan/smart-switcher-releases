@@ -33,6 +33,12 @@ The order within each section may change.
 
 ## Shipped
 
+**0.2.2** — urgent fix
+- If another window opens during a correction, the program no longer types into it or damages the text in the first window.
+- A mouse click during a correction no longer scrambles the text.
+- In browsers in full screen (F11) the program corrects typing again.
+- A typo typed several times in a row no longer lands in your personal dictionary.
+
 **0.2.0**
 - English is corrected with our own rules and dictionaries: typos, word forms, grammar. British and American spelling are both kept.
 - In Russian, our own model picks the typo fix and the word form from the whole sentence.
