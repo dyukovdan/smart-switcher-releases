@@ -43,7 +43,7 @@ You can change your answer at any time: open the settings, go to "About" and use
 
 ## When text or other data leaves your computer
 
-Your text leaves the computer only if you turn on cloud correction. Both options below are off by default.
+Your text leaves the computer only if you turn on cloud correction. Both options below are experimental (the Experimental section in settings) and off by default.
 
 - **Cloud correction.** The sentence being corrected, or the text you selected, is sent to the service you choose: ChatGPT (Codex) or Claude through your own subscription, or another service by your API key. This happens when you press Shift, and also while you type if the app cannot fix a finished sentence by itself. That service handles the text under its own privacy policy. Turn the option off in the settings to stop it.
 - **Phrase continuation by a neural network.** The app downloads the engine from GitHub and the model from Hugging Face. Those sites see your IP address, as with any download. The model then runs on your computer and your text is not sent.
@@ -111,7 +111,7 @@ Smart Switcher исправляет текст в Windows, пока вы печ�
 
 ## Когда текст или другие данные покидают компьютер
 
-Текст уходит с компьютера, только если вы включите облачную правку. Обе функции ниже по умолчанию выключены.
+Текст уходит с компьютера, только если вы включите облачную правку. Обе функции ниже экспериментальные (раздел «Экспериментальное» в настройках) и по умолчанию выключены.
 
 - **Облачная правка.** Исправляемое предложение или выделенный текст отправляется в выбранный вами сервис: ChatGPT (Codex) или Claude по вашей подписке либо другой сервис по вашему ключу API. Это происходит по нажатию Shift, а также во время набора, если программа не может сама исправить законченное предложение. Сервис обрабатывает текст по своей политике конфиденциальности. Чтобы прекратить отправку, выключите функцию в настройках.
 - **Продолжение фразы нейросетью.** Программа скачивает движок с GitHub и модель с Hugging Face. Эти сайты видят ваш IP-адрес, как при любом скачивании. Дальше модель работает на вашем компьютере, текст никуда не отправляется.
