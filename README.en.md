@@ -207,7 +207,7 @@ Classic switchers decide word by word, so they keep making the same mistakes. Sm
 | `KPI` in the middle of a Russian sentence turns into `ЛЗШ` | Leaves Latin acronyms alone |
 | Gets in the way in games | Does nothing in full-screen games and presentations |
 | Converting a selection wipes the clipboard | Restores the previous clipboard contents |
-| Logs everything you type | Keeps no log of what you type and sends no text (cloud fixes are off until you turn them on). Only what the app has learned stays on your PC |
+| Logs everything you type | Keeps no log of what you type. Sends no text: cloud fixes and sending corrected words are off until you turn them on. Only what the app has learned stays on your PC |
 
 ### Comparison with other layout switchers
 
@@ -259,6 +259,7 @@ Layout correction, measured by automated tests.
 Full text: [privacy policy](PRIVACY.md).
 
 - What you type is not logged and not sent anywhere. In the app's own log, typed text is hidden: only its length is written.
+- If you choose "I’ll help", corrected words are sent once a day and numbers about typing once a week: [exactly what](PRIVACY.md#helping-the-app-improve). Without that, nothing is sent.
 - The app itself goes online for the daily update check on GitHub, to download updates and, only if you answer "yes" to its question, to [count active users](PRIVACY.md#counting-active-users): it opens a dated file link on GitHub, with no ID. If you ask for it, the app also downloads the neural network model. Agreement and commas by our own model work offline.
 - Cloud fixes are an experimental feature and are off by default. If you turn them on, the sentence goes to ChatGPT (Codex) under your subscription (or to another service you choose): when you press Shift, and also without it while you type, if a finished sentence has words the app does not know, or if after you change a word in the middle the app finds nothing to adjust by itself. Passwords, terminals and excluded apps are never sent.
 - What the app has learned (single words, undone fixes, per-app stats) is in `%APPDATA%\SmartSwitcher\profile.json`. Delete it to reset learning. If you turn on word suggestions, their memory (words and how often they go together) is kept in the same folder.
