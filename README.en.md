@@ -6,7 +6,7 @@
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.3.0/SmartSwitcher-0.3.0-setup.exe"><img src="assets/download-en.png" alt="Download for Windows" width="420"></a>
 </p>
 
-<p align="center">Click the button to download one file: the installer, 84 MB. Works on Windows 10 and 11. <a href="#how-to-install">How to install</a></p>
+<p align="center">Click the button to download one file: the installer, 139 MB. Works on Windows 10 and 11. <a href="#how-to-install">How to install</a></p>
 
 <p align="center">
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/latest"><img src="https://img.shields.io/github/v/release/dyukovdan/smart-switcher-releases?label=version&color=2c2c2c" alt="Latest version"></a>
