@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.3.0/SmartSwitcher-0.3.0-setup.exe"><img src="assets/download-en.png" alt="Download for Windows" width="420"></a>
+  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.4.0/SmartSwitcher-0.4.0-setup.exe"><img src="assets/download-en.png" alt="Download for Windows" width="420"></a>
 </p>
 
 <p align="center">Click the button to download one file: the installer, 139 MB. Works on Windows 10 and 11. <a href="#how-to-install">How to install</a></p>
@@ -18,7 +18,7 @@
 
 # Smart Switcher fixes your mistakes as you type
 
-> **Public beta 0.3.0.** Everything important works day to day, but rough edges are possible. Found a bug? Tell us in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
+> **Public beta 0.4.0.** Everything important works day to day, but rough edges are possible. Found a bug? Tell us in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
 
 **Typos disappear while you type, in the app you are already in.** No underlines to click, nothing to copy or paste, no internet, no account.
 
@@ -36,7 +36,7 @@ A single press of Shift tidies the whole sentence at the cursor, or the selected
 
 ## How to install
 
-1. **[Download the installer](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.3.0/SmartSwitcher-0.3.0-setup.exe)**. It is one file, `SmartSwitcher-0.3.0-setup.exe`. You don't need to download anything else.
+1. **[Download the installer](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.4.0/SmartSwitcher-0.4.0-setup.exe)**. It is one file, `SmartSwitcher-0.4.0-setup.exe`. You don't need to download anything else.
 2. **Open the downloaded file** with a double click: it is in your Downloads folder. If the browser asks whether to keep the file, keep it.
 3. **If Windows shows a blue window**, click "More info", then "Run anyway". Windows does this for apps without a paid digital signature, and ours doesn't have one yet.
 4. **Choose the language, then click "Next", "Install" and "Finish".** If Windows asks for permission, answer "Yes": the installer adds a free Microsoft component (.NET) once, and the app can't start without it. This step needs internet.
@@ -250,13 +250,12 @@ Layout correction, measured by automated tests.
 
 **Requirements:** Windows 10 or 11, 64-bit. Administrator rights are needed only once, if the PC does not have the .NET 10 Desktop Runtime yet.
 
-**Files on the [release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** to install the app you only need `SmartSwitcher-0.3.0-setup.exe`. The app downloads `update.exe` by itself when it updates. You don't need `data.zip` or Source code to install: the first holds CC BY-SA dictionaries, the second is a copy of this page.
+**Files on the [release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** to install the app you only need `SmartSwitcher-0.4.0-setup.exe`. The app downloads `update.exe` by itself when it updates. You don't need `data.zip` or Source code to install: the first holds CC BY-SA dictionaries, the second is a copy of this page.
 
 ## Known limitations
 
 - Windows 10 and 11 only.
 - In English, German, Spanish, French and Portuguese the app finds only some of the mistakes within a sentence. In the other languages it fixes typos. Full word agreement and commas work for Russian only.
-- Shift on selected text fixes one line or one paragraph at a time.
 - The app does not yet work in windows of programs run as administrator.
 - Not every agreement error gets fixed.
 - The installer is not code-signed yet.
