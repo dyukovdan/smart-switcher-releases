@@ -255,6 +255,7 @@ Layout correction, measured by automated tests.
 ## Known limitations
 
 - Windows 10 and 11 only.
+- If a page itself moves the cursor to another field while the app is correcting a word, one letter of the correction may end up in that field, including a password field, and the word may be left cut short. This does not apply when you switch fields yourself (Tab, click, Alt+Tab).
 - In English, German, Spanish, French and Portuguese the app finds only some of the mistakes within a sentence. In the other languages it fixes typos. Full word agreement and commas work for Russian only.
 - The app does not yet work in windows of programs run as administrator.
 - Not every agreement error gets fixed.
