@@ -11,18 +11,18 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 - **More accurate Russian word agreement** (case, gender, verb): one shared model for agreement and the letter «ё», with context from neighbouring sentences.
 - Corrections while you are still in the sentence, without waiting for the full stop: commas, typos and agreement of neighbouring words, as soon as the program is sure.
 - Undoing a correction with Backspace right after it.
-- Capital letters in names and places («москва» → «Москва»).
-- Automatic expansion of common abbreviations («итд» → «и т. д.»), which you can turn off.
-- Typing statistics: your frequent mistakes, frequent words, typing speed.
+- Typing statistics: your frequent mistakes with the rule and a tip to remember it.
+- Shift on selected text across several paragraphs, without losing the selection if you keep typing.
+- Pasted text is left alone unless you press Shift.
+- Indonesian and Malay: interface, typo and grammar correction.
 
 ## Next
 
 - Working in windows of programs run as administrator.
-- Indonesian and Malay: interface, typo and grammar correction.
 
 ## Ideas for later
 
-- Correction in more languages: Spanish, Portuguese, German, French, Turkish, Italian, Polish, Ukrainian, Dutch, with a product page in each of them.
+- Correction in more languages: Turkish, Italian, Polish, Ukrainian, Dutch, and fuller Spanish, Portuguese, German, French, with a product page in each of them.
 - Rewrite the selected text: shorter, simpler, more formal, friendlier.
 - Translate the selected text in place.
 - A shared term list for teams.
@@ -32,6 +32,17 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 The order within each section may change.
 
 ## Shipped
+
+**0.3.0**
+- New window look: large text, fewer frames, light and dark theme. "What's new" after an update.
+- Names and places get a capital letter: «у ивана петрова» → «у Ивана Петрова».
+- Abbreviations expanded by the rules: «итд» → «и т. д.».
+- Commas are placed by a new model together with rules, with fewer extra commas.
+- In English our own small neural network finds more mistakes, no internet needed.
+- German, Spanish, French and Portuguese: sentence errors and words typed in the wrong layout.
+- Typing is not disrupted when the window changes or you click; double Shift never erases someone else's text.
+- Typing statistics: frequent words and typical mistakes, counted on your computer.
+- Installer in 16 languages.
 
 **0.2.2** — urgent fix
 - If another window opens during a correction, the program no longer types into it or damages the text in the first window.
