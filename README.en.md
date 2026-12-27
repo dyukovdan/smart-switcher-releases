@@ -32,7 +32,7 @@
 It also works in Italian, Portuguese, Polish, Turkish and [other languages](#languages). The app picks up the keyboard layouts you have in Windows, so there is nothing to set up.
 A single press of Shift tidies the whole sentence at the cursor, or the selected text. Double Shift puts it back, and the app remembers the word you kept.
 
-**Grammar:** in English and the other languages above, it fixes typos only for now. English grammar is [in progress](docs/ROADMAP.en.md). Russian already gets word agreement and commas: see [If you also type in Russian](#if-you-also-type-in-russian).
+**Grammar:** in English, German, Spanish, French and Portuguese it also fixes some mistakes within a sentence: `He don't know` → `He doesn't know`, `in einer kleinem Stadt` → `in einer kleinen Stadt`. It does not catch everything yet. In the other languages it fixes typos. Russian gets the most, with word agreement and commas: see [If you also type in Russian](#if-you-also-type-in-russian).
 
 ## How to install
 
@@ -47,7 +47,7 @@ Done. The app opens by itself and shows how to use it in four short steps. Its i
   <img src="assets/smartscreen-en.png" alt="Diagram of the blue Windows window: first click More info, then Run anyway" width="760">
 </p>
 
-> **Why does Windows show a warning?** The app is made by one person and has no paid signature. We wanted to publish it in the Microsoft Store, where signing is free, but Microsoft rejected the developer account and did not give a reason. Other developers, including some from Russia, report the same kind of rejection ([example](https://learn.microsoft.com/en-us/answers/questions/6052127/individual-store-developer-account-country-russia), [another one](https://learn.microsoft.com/en-us/answers/questions/6038992/individual-microsoft-store-developer-verification)). We think this is unfair, have asked Microsoft to review the decision and are waiting for a reply. For now you have to click one extra button: "More info" → "Run anyway". Sorry for the inconvenience.
+> **Why does Windows show a warning?** The app is made by one person and has no paid signature. We wanted to publish it in the Microsoft Store, where signing is free, but Microsoft rejected the developer account. Other developers, including some from Russia, report the same kind of rejection ([example](https://learn.microsoft.com/en-us/answers/questions/6052127/individual-store-developer-account-country-russia), [another one](https://learn.microsoft.com/en-us/answers/questions/6038992/individual-microsoft-store-developer-verification)). We think this is unfair, have asked Microsoft to review the decision and are waiting for a reply. For now you have to click one extra button: "More info" → "Run anyway". Sorry for the inconvenience.
 
 **Didn't work?**
 - There is no blue window with "More info", but Windows 11 still won't run the file. Most likely Smart App Control is on. It blocks unsigned apps, and [there is no way to allow a single app](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003). The app can't be installed on such a PC for now. We don't recommend turning protection off for us.
@@ -57,7 +57,9 @@ Done. The app opens by itself and shows how to use it in four short steps. Its i
 
 - **Fixes typos by itself.** `recieve` → `receive`, `definately` → `definitely`, `Informtion` → `Information`. It only touches a word that does not exist in the language and has one clear correction.
 - **English grammar by rules, dictionaries and our own small neural network.** It works offline. Word forms are checked against the words around them. British and American spelling are both left as typed.
+- **German, Spanish, French and Portuguese have their own small networks too.** `las casas nuevo` → `las casas nuevas`, `je retournes` → `je retourne`. They also work offline.
 - **Several languages, one app.** Write an email in English, the next one in German or Spanish: each language has its own dictionary.
+- **Typing statistics.** Your frequent words, common mistakes and speed by week, all counted on your PC.
 - **One Shift fixes the sentence** at the cursor, or the selected text.
 - **You have the last word.** Double Shift undoes a fix, even if you have typed a few more words since. The word goes to your personal dictionary, and the app leaves it alone from then on.
 - **You choose what it fixes.** Typos, capital letters, punctuation and layout can be turned on and off separately.
@@ -76,10 +78,10 @@ Grammarly, LanguageTool and Word underline a mistake and wait for you to pick a 
 | How it corrects | by itself, as you type | underlines, you accept | underlines, you accept | underlines, you accept |
 | Where it works | everyday Windows apps | browsers, Windows, Mac, phones | browsers, Word, some Windows apps | Word |
 | Your text | stays on your PC (cloud fixes are off by default) | goes to the service | goes to the service, or to your own server | depends on your settings |
-| English grammar | not yet, typos only | ✅ | ✅ | ✅ |
+| English grammar | some mistakes | ✅ | ✅ | ✅ |
 | Explanations and style advice | — | ✅ | ✅ | ✅ |
 
-If you want English grammar and style advice today, Grammarly or LanguageTool will suit you better. Smart Switcher is for people who want typos gone without clicking, in several languages.
+If you want thorough English grammar checking and style advice, Grammarly or LanguageTool will suit you better. Smart Switcher is for people who want typos and common mistakes gone without clicking, in several languages.
 
 Other products are described from their own pages as of December 22, 2026.
 
@@ -117,7 +119,9 @@ Other products are described from their own pages as of December 22, 2026.
 **Keyboard layouts:** English, Russian, Ukrainian, Spanish, German, French, Italian, Portuguese, Polish, Turkish, Latvian, Lithuanian, Estonian, Hebrew.
 The app uses English plus the languages whose layouts you added in Windows, and switches only between them. You can turn languages on and off in the settings, in the Languages section.
 Layout tables (QWERTZ, AZERTY and others) are read from Windows, so national keyboard variants work too.
-It does not switch between two Latin layouts (for example German and English): the risk of breaking a correct word is higher than the benefit. For those languages the value is typo fixes, shortcuts and switching to and from Cyrillic or Hebrew.
+A word typed in the wrong Latin layout is fixed too, when the result is a frequent word and what you typed is not a word: `sch;n` → `schön`. This works for English, German, Spanish, French and Portuguese. When in doubt, the app leaves the word as typed.
+
+**Mistakes within a sentence:** Russian, English, German, Spanish, French, Portuguese. In the other languages the app fixes typos.
 
 **Interface in 16 languages:** English, русский, українська, беларуская, Deutsch, français, español, italiano, português, polski, Türkçe, latviešu, lietuvių, eesti, Ελληνικά, עברית.
 
@@ -163,6 +167,8 @@ Smart Switcher started as a tool for people who type in Russian and English, and
 - **A single Shift** fixes the sentence at the cursor: typos, word endings (Russian «купил новую квартира» → «купил новую квартиру»), commas. Select text first to fix just the selection. Double Shift puts it back.
 - **Word agreement** (case, gender, verb) is handled by our own small neural network right on your PC: about 37 MB, no internet. Rules suggest the options and the model picks one. In our tests it fixes about three quarters of agreement errors and almost never touches correct text.
 - **Commas** are placed by our own on-device model (based on RUPunct_small). It is cautious: no more unwanted commas than the rules alone would add.
+- Capital letters in names: «у ивана петрова» → «у Ивана Петрова».
+- Abbreviations written by the rules: «итд» → «и т. д.».
 - As you type: a capital letter at the start of a sentence, «guillemets» instead of straight quotes, a dash instead of a hyphen between words, and the Russian letter ё where it is unambiguous.
 
 ### Its own AI, not someone else's server
@@ -173,7 +179,7 @@ AI writing tools usually live on a server: you send your text there and wait. Th
 - **It is small and does one job.** The word agreement model is about 37 MB. It doesn't chat or rewrite your text, it picks the right form of a word.
 - **We trained it ourselves.** The agreement model was trained for Smart Switcher. The comma model is based on the open RUPunct_small and fine-tuned by us.
 
-For now this AI handles Russian grammar and commas. English gets typo and layout fixes.
+This AI does the most in Russian: grammar and commas. English, German, Spanish, French and Portuguese have their own smaller networks that fix some mistakes within a sentence.
 
 The AI is the same for everyone and does not train on your text. What is personal is your dictionary and the memory of your undos, and both stay on your PC. Text goes online only if you turn on cloud fixes yourself; they are off by default.
 
@@ -249,7 +255,8 @@ Layout correction, measured by automated tests.
 ## Known limitations
 
 - Windows 10 and 11 only.
-- In English, German, Spanish, French and other languages the app fixes typos, not grammar. Word agreement and commas work for Russian only.
+- In English, German, Spanish, French and Portuguese the app finds only some of the mistakes within a sentence. In the other languages it fixes typos. Full word agreement and commas work for Russian only.
+- Shift on selected text fixes one line or one paragraph at a time.
 - The app does not yet work in windows of programs run as administrator.
 - Not every agreement error gets fixed.
 - The installer is not code-signed yet.
@@ -291,9 +298,9 @@ Yes, in careful mode: only obvious mistakes are fixed, commands, flags and paths
 </details>
 
 <details>
-<summary><b>Can I switch between English and German (or another Latin layout)?</b></summary>
+<summary><b>Does it fix the wrong layout between English and German (or another Latin layout)?</b></summary>
 
-No, on purpose: the letters are almost the same and the risk of breaking a correct word is high. Typo fixes and shortcuts still work in those languages.
+Yes, since version 0.3.0, for English, German, Spanish, French and Portuguese, and cautiously: only when the result is a frequent word and what you typed is not a word. For example, <code>sch;n</code> becomes <code>schön</code>.
 </details>
 
 <details>
@@ -305,7 +312,7 @@ Not yet, Windows 10 and 11 only.
 <details>
 <summary><b>How much memory does it use?</b></summary>
 
-Fixing a word takes about 3 ms; the agreement model is about 37 MB. The large phrase-continuation network, if you turn it on, takes at least 1 GB more memory and is unloaded when you are not typing.
+Fixing a word takes about 3 ms. When idle, the app uses about 260 MB of memory (version 0.3.0, measured on our PC), because its dictionaries and small networks stay ready. Models for languages you are not using free their memory after five minutes. The large phrase-continuation network, if you turn it on, takes at least 1 GB more memory and is unloaded when you are not typing.
 </details>
 
 <details>
