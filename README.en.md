@@ -165,7 +165,7 @@ Smart Switcher started as a tool for people who type in Russian and English, and
 - Change a word in the middle of a sentence and the neighbouring forms adjust to it.
 - Not active while typing in terminals and code editors.
 - **A single Shift** fixes the sentence at the cursor: typos, word endings (Russian «купил новую квартира» → «купил новую квартиру»), commas. Select text first to fix just the selection. Double Shift puts it back.
-- **Word agreement** (case, gender, verb) is handled by our own small neural network right on your PC: about 37 MB, no internet. Rules suggest the options and the model picks one. In our tests it fixes about three quarters of agreement errors and almost never touches correct text.
+- **Word agreement** (case, gender, verb) is handled by our own small neural network right on your PC: about 37 MB, no internet. Rules suggest the options and the model picks one. It usually fixes clear mistakes between neighbouring words, but misses some in long or complex sentences. It almost never touches correct text.
 - **Commas** are placed by our own on-device model (based on RUPunct_small). It is cautious: no more unwanted commas than the rules alone would add.
 - Capital letters in names: «у ивана петрова» → «у Ивана Петрова».
 - Abbreviations written by the rules: «итд» → «и т. д.».
@@ -194,7 +194,7 @@ We tried 85 new Russian phrases with version 0.1.5 and with the open version of 
 | Typos | 8 of 10 | **10 of 10** |
 | Correct phrases changed or flagged | 0 of 30 | 0 of 30 |
 
-We wrote the phrases ourselves and the set is small, so treat it as an illustration. [All phrases and results](docs/check-85.md) (in Russian). Other products are described from their own pages as of December 22, 2026; "partly" for LanguageTool comes from this check, for Word from its list of Russian rules.
+The phrases are short, we wrote them ourselves and the set is small, so treat it as an illustration. [All phrases and results](docs/check-85.md) (in Russian). Other products are described from their own pages as of December 22, 2026; "partly" for LanguageTool comes from this check, for Word from its list of Russian rules.
 
 ### How it differs from other layout switchers
 
