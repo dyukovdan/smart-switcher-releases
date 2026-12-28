@@ -11,9 +11,8 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 - **More accurate Russian word agreement** (case, gender, verb): one shared model for agreement and the letter «ё», with context from neighbouring sentences.
 - Corrections while you are still in the sentence, without waiting for the full stop: commas, typos and agreement of neighbouring words, as soon as the program is sure.
 - Undoing a correction with Backspace right after it.
-- Typing statistics: your frequent mistakes with the rule and a tip to remember it.
-- Shift on selected text across several paragraphs, without losing the selection if you keep typing.
 - Pasted text is left alone unless you press Shift.
+- Automatic updates can be turned off.
 - Indonesian and Malay: interface, typo and grammar correction.
 
 ## Next
@@ -32,6 +31,14 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 The order within each section may change.
 
 ## Shipped
+
+**0.4.0**
+- Typing is not disrupted: the cursor returns to the end of the text, letters are not lost and do not land in the middle of a word if the computer briefly freezes.
+- Holding Enter in the abbreviation question window does not send the message; Backspace deletes an emoji in one go.
+- Correct words are changed less often; a verb before its subject agrees with it: «Вчера приехал моя подруга» → «Вчера приехала моя подруга».
+- Shift corrects several selected paragraphs at once, double Shift restores them.
+- Typing statistics get a "Your frequent mistakes" section: what is wrong, what is right and how to remember it.
+- In Edge the program notices a Tab into a password field and leaves the password alone.
 
 **0.3.0**
 - New window look: large text, fewer frames, light and dark theme. "What's new" after an update.
