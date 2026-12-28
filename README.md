@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.4.0/SmartSwitcher-0.4.0-setup.exe"><img src="assets/download-ru.png" alt="Скачать для Windows" width="420"></a>
+  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/latest/download/SmartSwitcher-setup.exe"><img src="assets/download-ru.png" alt="Скачать для Windows" width="420"></a>
 </p>
 
 <p align="center">Нажмите кнопку, и скачается один файл: установщик, 139 МБ. Подходит для Windows 10 и 11. <a href="#как-установить">Как установить</a></p>
@@ -31,7 +31,7 @@ Smart Switcher работает и как корректор русского т
 
 ## Как установить
 
-1. **[Скачайте установщик](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.4.0/SmartSwitcher-0.4.0-setup.exe)**. Это один файл, `SmartSwitcher-0.4.0-setup.exe`. Больше ничего скачивать не нужно.
+1. **[Скачайте установщик](https://github.com/dyukovdan/smart-switcher-releases/releases/latest/download/SmartSwitcher-setup.exe)**. Это один файл, `SmartSwitcher-0.4.0-setup.exe`. Больше ничего скачивать не нужно.
 2. **Откройте скачанный файл** двойным щелчком: он в папке «Загрузки». Если браузер спросит, сохранять ли файл, согласитесь.
 3. **Если Windows показала синее окно**, нажмите «Подробнее», затем «Выполнить в любом случае». Так Windows встречает программы без платной цифровой подписи, у нашей её пока нет.
 4. **Выберите язык и нажимайте «Далее», «Установить» и «Завершить».** Если Windows спросит разрешение, ответьте «Да»: установщик один раз ставит бесплатный компонент Microsoft (.NET), без него программа не запустится. Для этого нужен интернет.

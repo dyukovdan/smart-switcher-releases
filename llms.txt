@@ -42,7 +42,7 @@
 
 ## Links
 
-- [Download the installer, version 0.4.0](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.4.0/SmartSwitcher-0.4.0-setup.exe) (direct link; the only file a person needs)
+- [Download the installer, version 0.4.0](https://github.com/dyukovdan/smart-switcher-releases/releases/latest/download/SmartSwitcher-setup.exe) (direct link; the only file a person needs)
 - [Latest release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest): pick `SmartSwitcher-<version>-setup.exe`
 - [README in English](https://github.com/dyukovdan/smart-switcher-releases/blob/main/README.en.md): features, comparison with Grammarly/LanguageTool/Word and Punto/Caramba/Orfo, FAQ
 - [README на русском](https://github.com/dyukovdan/smart-switcher-releases/blob/main/README.md): возможности, сравнение, вопросы и ответы

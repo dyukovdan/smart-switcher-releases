@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.4.0/SmartSwitcher-0.4.0-setup.exe"><img src="assets/download-en.png" alt="Download for Windows" width="420"></a>
+  <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/latest/download/SmartSwitcher-setup.exe"><img src="assets/download-en.png" alt="Download for Windows" width="420"></a>
 </p>
 
 <p align="center">Click the button to download one file: the installer, 139 MB. Works on Windows 10 and 11. <a href="#how-to-install">How to install</a></p>
@@ -36,7 +36,7 @@ A single press of Shift tidies the whole sentence at the cursor, or the selected
 
 ## How to install
 
-1. **[Download the installer](https://github.com/dyukovdan/smart-switcher-releases/releases/download/v0.4.0/SmartSwitcher-0.4.0-setup.exe)**. It is one file, `SmartSwitcher-0.4.0-setup.exe`. You don't need to download anything else.
+1. **[Download the installer](https://github.com/dyukovdan/smart-switcher-releases/releases/latest/download/SmartSwitcher-setup.exe)**. It is one file, `SmartSwitcher-0.4.0-setup.exe`. You don't need to download anything else.
 2. **Open the downloaded file** with a double click: it is in your Downloads folder. If the browser asks whether to keep the file, keep it.
 3. **If Windows shows a blue window**, click "More info", then "Run anyway". Windows does this for apps without a paid digital signature, and ours doesn't have one yet.
 4. **Choose the language, then click "Next", "Install" and "Finish".** If Windows asks for permission, answer "Yes": the installer adds a free Microsoft component (.NET) once, and the app can't start without it. This step needs internet.
