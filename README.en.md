@@ -6,7 +6,7 @@
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/latest/download/SmartSwitcher-setup.exe"><img src="assets/download-en.png" alt="Download for Windows" width="420"></a>
 </p>
 
-<p align="center">Click the button to download one file: the installer, 139 MB. Works on Windows 10 and 11. <a href="#how-to-install">How to install</a></p>
+<p align="center">Click the button to download one file: the installer, 153 MB. Works on Windows 10 and 11. <a href="#how-to-install">How to install</a></p>
 
 <p align="center">
   <a href="https://github.com/dyukovdan/smart-switcher-releases/releases/latest"><img src="https://img.shields.io/github/v/release/dyukovdan/smart-switcher-releases?label=version&color=2c2c2c" alt="Latest version"></a>
@@ -18,7 +18,7 @@
 
 # Smart Switcher fixes your mistakes as you type
 
-> **Public beta 0.4.0.** Everything important works day to day, but rough edges are possible. Found a bug? Tell us in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
+> **Public beta 0.5.0.** Everything important works day to day, but rough edges are possible. Found a bug? Tell us in [Issues](https://github.com/dyukovdan/smart-switcher-releases/issues).
 
 **Typos disappear while you type, in the app you are already in.** No underlines to click, nothing to copy or paste, no internet, no account.
 
@@ -36,7 +36,7 @@ A single press of Shift tidies the whole sentence at the cursor, or the selected
 
 ## How to install
 
-1. **[Download the installer](https://github.com/dyukovdan/smart-switcher-releases/releases/latest/download/SmartSwitcher-setup.exe)**. It is one file, `SmartSwitcher-0.4.0-setup.exe`. You don't need to download anything else.
+1. **[Download the installer](https://github.com/dyukovdan/smart-switcher-releases/releases/latest/download/SmartSwitcher-setup.exe)**. It is one file, `SmartSwitcher-0.5.0-setup.exe`. You don't need to download anything else.
 2. **Open the downloaded file** with a double click: it is in your Downloads folder. If the browser asks whether to keep the file, keep it.
 3. **If Windows shows a blue window**, click "More info", then "Run anyway". Windows does this for apps without a paid digital signature, and ours doesn't have one yet.
 4. **Choose the language, then click "Next", "Install" and "Finish".** If Windows asks for permission, answer "Yes": the installer adds a free Microsoft component (.NET) once, and the app can't start without it. This step needs internet.
@@ -116,14 +116,14 @@ Other products are described from their own pages as of December 22, 2026.
 
 ## Languages
 
-**Keyboard layouts:** English, Russian, Ukrainian, Spanish, German, French, Italian, Portuguese, Polish, Turkish, Latvian, Lithuanian, Estonian, Hebrew.
+**Keyboard layouts:** English, Russian, Ukrainian, Spanish, German, French, Italian, Portuguese, Polish, Turkish, Latvian, Lithuanian, Estonian, Hebrew, Greek, Arabic, Indonesian, Malay.
 The app uses English plus the languages whose layouts you added in Windows, and switches only between them. You can turn languages on and off in the settings, in the Languages section.
 Layout tables (QWERTZ, AZERTY and others) are read from Windows, so national keyboard variants work too.
 A word typed in the wrong Latin layout is fixed too, when the result is a frequent word and what you typed is not a word: `sch;n` → `schön`. This works for English, German, Spanish, French and Portuguese. When in doubt, the app leaves the word as typed.
 
-**Mistakes within a sentence:** Russian, English, German, Spanish, French, Portuguese. In the other languages the app fixes typos.
+**Mistakes within a sentence:** Russian, English, German, Spanish, French, Portuguese. In the other languages the app fixes typos; in Arabic it fixes only the layout.
 
-**Interface in 16 languages:** English, русский, українська, беларуская, Deutsch, français, español, italiano, português, polski, Türkçe, latviešu, lietuvių, eesti, Ελληνικά, עברית.
+**Interface in 19 languages:** English, русский, українська, беларуская, Deutsch, français, español, italiano, português, polski, Türkçe, latviešu, lietuvių, eesti, Ελληνικά, עברית, العربية, Bahasa Indonesia, Bahasa Melayu.
 
 ## Hotkeys
 
@@ -250,7 +250,7 @@ Layout correction, measured by automated tests.
 
 **Requirements:** Windows 10 or 11, 64-bit. Administrator rights are needed only once, if the PC does not have the .NET 10 Desktop Runtime yet.
 
-**Files on the [release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** to install the app you only need `SmartSwitcher-0.4.0-setup.exe`. The app downloads `update.exe` by itself when it updates. You don't need `data.zip` or Source code to install: the first holds CC BY-SA dictionaries, the second is a copy of this page.
+**Files on the [release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest):** to install the app you only need `SmartSwitcher-0.5.0-setup.exe`. The app downloads `update.exe` by itself when it updates. You don't need `data.zip` or Source code to install: the first holds CC BY-SA dictionaries, the second is a copy of this page.
 
 ## Known limitations
 
