@@ -22,11 +22,11 @@
 ## Key facts
 
 - Platform: Windows 10 and 11, x64. Requires .NET 10 Desktop Runtime; the installer downloads it from Microsoft if missing.
-- Install: one setup file (about 139 MB), installs per user without administrator rights (Windows may ask for them once to add .NET), starts with Windows, checks for updates daily.
+- Install: one setup file (about 153 MB), installs per user without administrator rights (Windows may ask for them once to add .NET), starts with Windows, checks for updates daily.
 - Memory: about 260 MB when idle (version 0.3.0, measured on the project's test PC). Models of languages not in use are unloaded after five minutes.
 - Optional donations on Boosty: https://boosty.to/smartswitcher/donate
 - Keyboard layouts: English, Russian, Ukrainian, Spanish, German, French, Italian, Portuguese, Polish, Turkish, Latvian, Lithuanian, Estonian, Hebrew. Layout tables are read from Windows (QWERTZ, AZERTY and others work). Between Latin layouts (English, German, Spanish, French, Portuguese) a word is fixed only when the result is a frequent word and the typed text is not a word: `sch;n` → `schön`.
-- Interface languages (16): English, Russian, Ukrainian, Belarusian, German, French, Spanish, Italian, Portuguese, Polish, Turkish, Latvian, Lithuanian, Estonian, Greek, Hebrew.
+- Interface languages (19): English, Russian, Ukrainian, Belarusian, German, French, Spanish, Italian, Portuguese, Polish, Turkish, Latvian, Lithuanian, Estonian, Greek, Hebrew, Arabic, Indonesian, Malay.
 - Accuracy (automated tests on the 20,000 most frequent words per language, no context): 0.01–0.02% false corrections, about 2% misses.
 - Russian grammar: word agreement by an on-device model of about 37 MB, commas by a second on-device model. It usually fixes clear agreement mistakes between neighbouring words and misses some in long or complex sentences. On 85 short phrases written by the project, version 0.1.5 fixed 25 of 30 agreement errors, 10 of 15 comma errors and 8 of 10 typos, and changed 0 of 30 correct phrases. Phrases: https://github.com/dyukovdan/smart-switcher-releases/blob/main/docs/check-85.md
 - English, German, Spanish, French, Portuguese: typos and some mistakes within a sentence, by small on-device models (English also by rules).
@@ -42,7 +42,7 @@
 
 ## Links
 
-- [Download the installer, version 0.4.0](https://github.com/dyukovdan/smart-switcher-releases/releases/latest/download/SmartSwitcher-setup.exe) (direct link; the only file a person needs)
+- [Download the installer, version 0.5.0](https://github.com/dyukovdan/smart-switcher-releases/releases/latest/download/SmartSwitcher-setup.exe) (direct link; the only file a person needs)
 - [Latest release page](https://github.com/dyukovdan/smart-switcher-releases/releases/latest): pick `SmartSwitcher-<version>-setup.exe`
 - [README in English](https://github.com/dyukovdan/smart-switcher-releases/blob/main/README.en.md): features, comparison with Grammarly/LanguageTool/Word and Punto/Caramba/Orfo, FAQ
 - [README на русском](https://github.com/dyukovdan/smart-switcher-releases/blob/main/README.md): возможности, сравнение, вопросы и ответы

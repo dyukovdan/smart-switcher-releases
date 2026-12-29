@@ -11,9 +11,7 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 - **More accurate Russian word agreement** (case, gender, verb): one shared model for agreement and the letter «ё», with context from neighbouring sentences.
 - Corrections while you are still in the sentence, without waiting for the full stop: commas, typos and agreement of neighbouring words, as soon as the program is sure.
 - Undoing a correction with Backspace right after it.
-- Pasted text is left alone unless you press Shift.
-- Automatic updates can be turned off.
-- Indonesian and Malay: interface, typo and grammar correction.
+- Indonesian and Malay: grammar correction.
 
 ## Next
 
@@ -31,6 +29,13 @@ Want something sooner? Give the task a 👍 in [Issues](https://github.com/dyuko
 The order within each section may change.
 
 ## Shipped
+
+**0.5.0**
+- Typing is not disrupted: if a page moves the cursor into a password field, the letters of a fix do not land there. Pasted text is not fixed by itself, only on Shift.
+- Shift fixes finished and selected text in Notepad++.
+- Better Russian: commas, one-letter words in the wrong layout, hyphens, capitals in cities and abbreviations.
+- "My dictionary" in groups, a switch for automatic updates, the tray window no longer moves on a second monitor.
+- New languages: Greek, Arabic (layout only), Indonesian and Malay.
 
 **0.4.0**
 - Typing is not disrupted: the cursor returns to the end of the text, letters are not lost and do not land in the middle of a word if the computer briefly freezes.
